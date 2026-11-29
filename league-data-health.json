@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:56:11.116089+00:00",
+  "updatedAt": "2026-11-29T07:02:59.558329+00:00",
   "policy": {
     "publishVerifiedOnly": true,
     "preserveLastValidOnFailure": true,
@@ -11,11 +11,11 @@
     "leagues": 54,
     "visible": 38,
     "suspended": 16,
-    "activeFixtures": 7,
+    "activeFixtures": 6,
     "staleFixtures": 10,
     "needsSource": 0,
     "liveApiUnverified": 17,
-    "offSeason": 8
+    "offSeason": 9
   },
   "leagues": {
     "asian_games": {
@@ -44,7 +44,7 @@
       "publicVisible": true,
       "fixtureCount": 17,
       "recentOrUpcomingFixtureCount": 1,
-      "lastRecordedFixtureAt": "2026-11-28T21:11:36.930356+00:00",
+      "lastRecordedFixtureAt": "2026-11-29T02:03:56.788223+00:00",
       "nextRecordedFixtureAt": null,
       "sourceFiles": [
         "extended",
@@ -483,10 +483,10 @@
       "sport": "Tennis",
       "pipeline": "extended",
       "automatic": true,
-      "status": "active-fixtures",
+      "status": "off-season",
       "publicVisible": true,
       "fixtureCount": 1,
-      "recentOrUpcomingFixtureCount": 1,
+      "recentOrUpcomingFixtureCount": 0,
       "lastRecordedFixtureAt": "2026-11-08T00:00:00+00:00",
       "nextRecordedFixtureAt": null,
       "sourceFiles": [
@@ -496,7 +496,7 @@
       "statisticsPublished": false,
       "standingsPublished": false,
       "rankingsPublished": true,
-      "note": "Dated fixtures are present near the current coverage window."
+      "note": "Seasonal calendar: historical data is preserved during the break."
     },
     "australian_open": {
       "label": "Australian Open",
