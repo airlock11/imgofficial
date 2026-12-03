@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:37:21+08:00",
+  "updated_at": "2026-12-03T11:10:19+08:00",
   "refresh_minutes": 15,
   "leagues": {
     "pba": {
@@ -299,7 +299,7 @@
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-02T11:36:34+08:00"
+          "lastSlowCheckAt": "2026-12-03T11:09:35+08:00"
         },
         "failClosed": true
       }
@@ -1077,23 +1077,23 @@
         },
         {
           "team": "FEU Tamaraws",
-          "wins": 9,
-          "losses": 5
-        },
-        {
-          "team": "NU Bulldogs",
-          "wins": 9,
+          "wins": 10,
           "losses": 5
         },
         {
           "team": "De La Salle Green Archers",
-          "wins": 8,
+          "wins": 9,
+          "losses": 6
+        },
+        {
+          "team": "NU Bulldogs",
+          "wins": 9,
           "losses": 6
         },
         {
           "team": "UST Growling Tigers",
           "wins": 8,
-          "losses": 6
+          "losses": 7
         },
         {
           "team": "Ateneo Blue Eagles",
@@ -1112,6 +1112,32 @@
         }
       ],
       "games": [
+        {
+          "eventId": "uaap-live-59",
+          "date": "2026-12-02T18:00:00+08:00",
+          "displayTime": "Dec 2 · Final",
+          "away": "UST Growling Tigers",
+          "home": "De La Salle Green Archers",
+          "awayScore": "87",
+          "homeScore": "94",
+          "status": "Final",
+          "state": "final",
+          "sourceName": "UAAP Live Stats",
+          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=59"
+        },
+        {
+          "eventId": "uaap-live-60",
+          "date": "2026-12-02T14:30:00+08:00",
+          "displayTime": "Dec 2 · Final",
+          "away": "NU Bulldogs",
+          "home": "FEU Tamaraws",
+          "awayScore": "78",
+          "homeScore": "82",
+          "status": "Final",
+          "state": "final",
+          "sourceName": "UAAP Live Stats",
+          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=60"
+        },
         {
           "eventId": "uaap-live-57",
           "date": "2026-11-28T17:00:00+08:00",
@@ -1241,32 +1267,6 @@
           "state": "final",
           "sourceName": "UAAP Live Stats",
           "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=48"
-        },
-        {
-          "eventId": "uaap-live-47",
-          "date": "2026-11-11T17:30:00+08:00",
-          "displayTime": "Nov 11 · Final",
-          "away": "Ateneo Blue Eagles",
-          "home": "Adamson Soaring Falcons",
-          "awayScore": "55",
-          "homeScore": "62",
-          "status": "Final",
-          "state": "final",
-          "sourceName": "UAAP Live Stats",
-          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=47"
-        },
-        {
-          "eventId": "uaap-live-46",
-          "date": "2026-11-11T14:30:00+08:00",
-          "displayTime": "Nov 11 · Final",
-          "away": "UE Red Warriors",
-          "home": "UST Growling Tigers",
-          "awayScore": "70",
-          "homeScore": "97",
-          "status": "Final",
-          "state": "final",
-          "sourceName": "UAAP Live Stats",
-          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=46"
         }
       ],
       "automation": {
@@ -1285,7 +1285,7 @@
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-02T11:37:04+08:00"
+          "lastSlowCheckAt": "2026-12-03T11:10:05+08:00"
         },
         "failClosed": true
       }
@@ -1309,7 +1309,7 @@
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-02T11:36:34+08:00"
+        "lastSlowCheckAt": "2026-12-03T11:09:35+08:00"
       },
       "failClosed": true
     },
@@ -1329,7 +1329,7 @@
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-02T11:37:04+08:00"
+        "lastSlowCheckAt": "2026-12-03T11:10:05+08:00"
       },
       "failClosed": true
     }
