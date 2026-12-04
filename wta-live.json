@@ -2,22 +2,22 @@
   "special": true,
   "league": "WTA Tour",
   "live": true,
-  "updatedAt": "2026-12-04T17:54:35.517485+00:00",
+  "updatedAt": "2026-12-04T17:54:43.734587+00:00",
   "sourceName": "WTA Official Scores scrape",
   "sourceUrl": "https://www.wtatennis.com/scores/",
   "verificationSource": "WTA Official Scores",
   "verificationUrl": "https://www.wtatennis.com/scores/",
-  "pageLiveCount": 3,
-  "parsedMatchCount": 3,
+  "pageLiveCount": 2,
+  "parsedMatchCount": 2,
   "note": "GitHub scrape of the rendered WTA Scores page. Game points, current set number, current-set games and per-set scores are stored separately.",
   "games": [
     {
       "eventId": "wta-scrape-0-v-strakhova-a-zolotareva",
-      "date": "2026-12-04T17:54:35.514583+00:00",
+      "date": "2026-12-04T17:54:43.731888+00:00",
       "displayTime": "Quito Open • Ecuador",
       "away": "V. Strakhova",
       "home": "A. Zolotareva",
-      "awayScore": "6 5 4 · 0",
+      "awayScore": "6 5 4 · 15",
       "homeScore": "4 7 5 · 15",
       "awaySets": [
         "6",
@@ -29,7 +29,7 @@
         "7",
         "5"
       ],
-      "awayPoint": "0",
+      "awayPoint": "15",
       "homePoint": "15",
       "currentSet": 3,
       "awayCurrentSetGames": 4,
@@ -38,7 +38,7 @@
       "homeSetsWon": 1,
       "round": "Quarterfinals",
       "court": "Court 2",
-      "status": "Live Match: 2:44 · Quarterfinals · Court 2",
+      "status": "Live Match: 2:45 · Quarterfinals · Court 2",
       "state": "live",
       "eventOnly": false,
       "title": "Quito Open • Ecuador",
@@ -48,46 +48,12 @@
       "verificationUrl": "https://www.wtatennis.com/scores/"
     },
     {
-      "eventId": "wta-scrape-1-j-riera-i-oz",
-      "date": "2026-12-04T17:54:35.514866+00:00",
-      "displayTime": "Quito Open • Ecuador",
-      "away": "J. Riera",
-      "home": "I. Oz",
-      "awayScore": "3 2 · 0",
-      "homeScore": "6 5 · 0",
-      "awaySets": [
-        "3",
-        "2"
-      ],
-      "homeSets": [
-        "6",
-        "5"
-      ],
-      "awayPoint": "0",
-      "homePoint": "0",
-      "currentSet": 2,
-      "awayCurrentSetGames": 2,
-      "homeCurrentSetGames": 5,
-      "awaySetsWon": 0,
-      "homeSetsWon": 1,
-      "round": "Quarterfinals",
-      "court": "Center Court",
-      "status": "Live Match: 1:14 · Quarterfinals · Center Court",
-      "state": "live",
-      "eventOnly": false,
-      "title": "Quito Open • Ecuador",
-      "sourceName": "WTA Official Scores scrape",
-      "sourceUrl": "https://www.wtatennis.com/scores/",
-      "verificationSource": "WTA Official Scores",
-      "verificationUrl": "https://www.wtatennis.com/scores/"
-    },
-    {
-      "eventId": "wta-scrape-2-s-kartal-c-burel",
-      "date": "2026-12-04T17:54:35.515076+00:00",
+      "eventId": "wta-scrape-1-s-kartal-c-burel",
+      "date": "2026-12-04T17:54:43.732203+00:00",
       "displayTime": "Open Angers Loire Trélazé • France",
       "away": "S. Kartal",
       "home": "C. Burel",
-      "awayScore": "1 · 15",
+      "awayScore": "1 · 30",
       "homeScore": "1 · 30",
       "awaySets": [
         "1"
@@ -95,7 +61,7 @@
       "homeSets": [
         "1"
       ],
-      "awayPoint": "15",
+      "awayPoint": "30",
       "homePoint": "30",
       "currentSet": 1,
       "awayCurrentSetGames": 1,
@@ -104,7 +70,7 @@
       "homeSetsWon": 0,
       "round": "Quarterfinals",
       "court": "",
-      "status": "Live Match: 0:11 · Quarterfinals",
+      "status": "Live Match: 0:12 · Quarterfinals",
       "state": "live",
       "eventOnly": false,
       "title": "Open Angers Loire Trélazé • France",
