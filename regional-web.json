@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:10:19+08:00",
+  "updated_at": "2026-12-04T12:20:06+08:00",
   "refresh_minutes": 15,
   "leagues": {
     "pba": {
@@ -299,7 +299,7 @@
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-03T11:09:35+08:00"
+          "lastSlowCheckAt": "2026-12-04T12:19:23+08:00"
         },
         "failClosed": true
       }
@@ -1113,6 +1113,32 @@
       ],
       "games": [
         {
+          "eventId": "web-uaap-scheduled-7",
+          "date": "2026-12-06T14:30:00+08:00",
+          "displayTime": "Dec 6 · 2:30 PM",
+          "away": "De La Salle Green Archers",
+          "home": "UP Fighting Maroons",
+          "awayScore": "—",
+          "homeScore": "—",
+          "status": "Scheduled",
+          "state": "scheduled",
+          "sourceName": "SkedCheck",
+          "sourceUrl": "https://skedcheck.com/uaap-mens-basketball-schedule-scores/"
+        },
+        {
+          "eventId": "web-uaap-scheduled-8",
+          "date": "2026-12-06T18:00:00+08:00",
+          "displayTime": "Dec 6 · 6:00 PM",
+          "away": "NU Bulldogs",
+          "home": "FEU Tamaraws",
+          "awayScore": "—",
+          "homeScore": "—",
+          "status": "Scheduled",
+          "state": "scheduled",
+          "sourceName": "SkedCheck",
+          "sourceUrl": "https://skedcheck.com/uaap-mens-basketball-schedule-scores/"
+        },
+        {
           "eventId": "uaap-live-59",
           "date": "2026-12-02T18:00:00+08:00",
           "displayTime": "Dec 2 · Final",
@@ -1281,11 +1307,11 @@
           "gameDay": false,
           "todayGameCount": 0,
           "todayGames": [],
-          "nextGameAt": "",
+          "nextGameAt": "2026-12-06T14:30:00+08:00",
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-03T11:10:05+08:00"
+          "lastSlowCheckAt": "2026-12-04T12:19:50+08:00"
         },
         "failClosed": true
       }
@@ -1309,7 +1335,7 @@
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-03T11:09:35+08:00"
+        "lastSlowCheckAt": "2026-12-04T12:19:23+08:00"
       },
       "failClosed": true
     },
@@ -1325,11 +1351,11 @@
         "gameDay": false,
         "todayGameCount": 0,
         "todayGames": [],
-        "nextGameAt": "",
+        "nextGameAt": "2026-12-06T14:30:00+08:00",
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-03T11:10:05+08:00"
+        "lastSlowCheckAt": "2026-12-04T12:19:50+08:00"
       },
       "failClosed": true
     }
