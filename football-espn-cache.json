@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-05T16:52:06.412Z",
+  "updatedAt": "2026-12-05T22:56:34.844Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -9,22 +9,6 @@
       "espn": "eng.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "games": [
-        {
-          "eventId": "401879232",
-          "date": "2026-11-21T17:30Z",
-          "displayTime": "",
-          "home": "Newcastle United",
-          "away": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "homeScore": "2",
-          "awayScore": "2",
-          "state": "final",
-          "status": "FT",
-          "venue": "St. James' Park",
-          "competition": "Premier League",
-          "category": "England"
-        },
         {
           "eventId": "401879234",
           "date": "2026-11-22T14:00Z",
@@ -419,8 +403,8 @@
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "homeScore": "0",
           "awayScore": "2",
-          "state": "live",
-          "status": "90'+3'",
+          "state": "final",
+          "status": "FT",
           "venue": "Vitality Stadium",
           "competition": "Premier League",
           "category": "England"
@@ -433,10 +417,10 @@
           "away": "Crystal Palace",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "homeScore": "2",
+          "homeScore": "3",
           "awayScore": "3",
-          "state": "live",
-          "status": "90'+3'",
+          "state": "final",
+          "status": "FT",
           "venue": "Villa Park",
           "competition": "Premier League",
           "category": "England"
@@ -451,8 +435,8 @@
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "homeScore": "2",
           "awayScore": "1",
-          "state": "live",
-          "status": "90'+3'",
+          "state": "final",
+          "status": "FT",
           "venue": "Elland Road",
           "competition": "Premier League",
           "category": "England"
@@ -465,10 +449,10 @@
           "away": "Coventry City",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "homeScore": "2",
-          "awayScore": "0",
-          "state": "live",
-          "status": "15'",
+          "homeScore": "3",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Old Trafford",
           "competition": "Premier League",
           "category": "England"
@@ -483,8 +467,8 @@
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "homeScore": "0",
           "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "state": "final",
+          "status": "FT",
           "venue": "The City Ground",
           "competition": "Premier League",
           "category": "England"
@@ -497,10 +481,10 @@
           "away": "Manchester City",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "1",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Gtech Community Stadium",
           "competition": "Premier League",
           "category": "England"
@@ -1210,12 +1194,12 @@
           "rank": 2,
           "team": "Manchester City",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "played": 13,
+          "played": 14,
           "wins": 8,
-          "draws": 2,
+          "draws": 3,
           "losses": 3,
           "goalDiff": 10,
-          "points": 26
+          "points": 27
         },
         {
           "rank": 3,
@@ -1232,26 +1216,37 @@
           "rank": 4,
           "team": "Brighton & Hove Albion",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "played": 13,
+          "played": 14,
           "wins": 7,
-          "draws": 2,
+          "draws": 3,
           "losses": 4,
           "goalDiff": 16,
-          "points": 23
+          "points": 24
         },
         {
           "rank": 5,
-          "team": "AFC Bournemouth",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "played": 13,
+          "team": "Leeds United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "played": 14,
           "wins": 6,
-          "draws": 4,
+          "draws": 5,
           "losses": 3,
-          "goalDiff": 5,
-          "points": 22
+          "goalDiff": 7,
+          "points": 23
         },
         {
           "rank": 6,
+          "team": "Brentford",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "played": 14,
+          "wins": 5,
+          "draws": 7,
+          "losses": 2,
+          "goalDiff": 13,
+          "points": 22
+        },
+        {
+          "rank": 7,
           "team": "Chelsea",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "played": 14,
@@ -1262,29 +1257,29 @@
           "points": 22
         },
         {
-          "rank": 7,
-          "team": "Brentford",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "played": 13,
-          "wins": 5,
-          "draws": 6,
-          "losses": 2,
-          "goalDiff": 13,
-          "points": 21
-        },
-        {
           "rank": 8,
-          "team": "Leeds United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "played": 13,
-          "wins": 5,
-          "draws": 5,
-          "losses": 3,
-          "goalDiff": 6,
-          "points": 20
+          "team": "AFC Bournemouth",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "played": 14,
+          "wins": 6,
+          "draws": 4,
+          "losses": 4,
+          "goalDiff": 3,
+          "points": 22
         },
         {
           "rank": 9,
+          "team": "Hull City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "played": 14,
+          "wins": 5,
+          "draws": 6,
+          "losses": 3,
+          "goalDiff": 5,
+          "points": 21
+        },
+        {
+          "rank": 10,
           "team": "Tottenham Hotspur",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
           "played": 13,
@@ -1295,7 +1290,7 @@
           "points": 19
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "Newcastle United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "played": 13,
@@ -1306,26 +1301,15 @@
           "points": 19
         },
         {
-          "rank": 11,
-          "team": "Hull City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "played": 13,
-          "wins": 4,
-          "draws": 6,
-          "losses": 3,
-          "goalDiff": 3,
-          "points": 18
-        },
-        {
           "rank": 12,
           "team": "Aston Villa",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "played": 13,
+          "played": 14,
           "wins": 4,
-          "draws": 6,
+          "draws": 7,
           "losses": 3,
           "goalDiff": -2,
-          "points": 18
+          "points": 19
         },
         {
           "rank": 13,
@@ -1342,23 +1326,23 @@
           "rank": 14,
           "team": "Coventry City",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "played": 13,
+          "played": 14,
           "wins": 5,
           "draws": 0,
-          "losses": 8,
-          "goalDiff": -9,
+          "losses": 9,
+          "goalDiff": -11,
           "points": 15
         },
         {
           "rank": 15,
           "team": "Nottingham Forest",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "played": 13,
+          "played": 14,
           "wins": 3,
-          "draws": 4,
+          "draws": 5,
           "losses": 6,
           "goalDiff": -5,
-          "points": 13
+          "points": 14
         },
         {
           "rank": 16,
@@ -1375,15 +1359,26 @@
           "rank": 17,
           "team": "Ipswich Town",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-          "played": 13,
+          "played": 14,
           "wins": 3,
           "draws": 3,
-          "losses": 7,
-          "goalDiff": -9,
+          "losses": 8,
+          "goalDiff": -10,
           "points": 12
         },
         {
           "rank": 18,
+          "team": "Manchester United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "played": 14,
+          "wins": 2,
+          "draws": 5,
+          "losses": 7,
+          "goalDiff": -12,
+          "points": 11
+        },
+        {
+          "rank": 19,
           "team": "Sunderland",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
           "played": 13,
@@ -1394,29 +1389,18 @@
           "points": 9
         },
         {
-          "rank": 19,
-          "team": "Manchester United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "played": 13,
-          "wins": 1,
-          "draws": 5,
-          "losses": 7,
-          "goalDiff": -14,
-          "points": 8
-        },
-        {
           "rank": 20,
           "team": "Crystal Palace",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "played": 13,
+          "played": 14,
           "wins": 2,
-          "draws": 1,
+          "draws": 2,
           "losses": 10,
           "goalDiff": -17,
-          "points": 7
+          "points": 8
         }
       ],
-      "verifiedAt": "2026-12-05T16:52:05.897Z"
+      "verifiedAt": "2026-12-05T22:56:34.402Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -1424,38 +1408,6 @@
       "espn": "esp.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "games": [
-        {
-          "eventId": "401882797",
-          "date": "2026-11-21T17:30Z",
-          "displayTime": "",
-          "home": "Sevilla",
-          "away": "Real Betis",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "homeScore": "1",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Ramón Sánchez Pizjuán Stadium",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
-        {
-          "eventId": "401882798",
-          "date": "2026-11-21T20:00Z",
-          "displayTime": "",
-          "home": "Real Madrid",
-          "away": "Celta Vigo",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "homeScore": "2",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Santiago Bernabéu",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
         {
           "eventId": "401882804",
           "date": "2026-11-22T13:00Z",
@@ -1769,9 +1721,9 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "homeScore": "2",
-          "awayScore": "0",
-          "state": "live",
-          "status": "78'",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Estadio de Vallecas",
           "competition": "La Liga",
           "category": "Spain"
@@ -1784,10 +1736,10 @@
           "away": "Real Sociedad",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "3",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Estadio de la Cerámica",
           "competition": "La Liga",
           "category": "Spain"
@@ -1800,10 +1752,10 @@
           "away": "Celta Vigo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "4",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Spotify Camp Nou",
           "competition": "La Liga",
           "category": "Spain"
@@ -2230,12 +2182,12 @@
           "rank": 1,
           "team": "Barcelona",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "played": 15,
-          "wins": 14,
+          "played": 16,
+          "wins": 15,
           "draws": 0,
           "losses": 1,
-          "goalDiff": 41,
-          "points": 42
+          "goalDiff": 44,
+          "points": 45
         },
         {
           "rank": 2,
@@ -2285,15 +2237,26 @@
           "rank": 6,
           "team": "Real Sociedad",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "played": 15,
+          "played": 16,
           "wins": 7,
           "draws": 1,
-          "losses": 7,
-          "goalDiff": -6,
+          "losses": 8,
+          "goalDiff": -8,
           "points": 22
         },
         {
           "rank": 7,
+          "team": "Villarreal",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "played": 15,
+          "wins": 6,
+          "draws": 3,
+          "losses": 6,
+          "goalDiff": 4,
+          "points": 21
+        },
+        {
+          "rank": 8,
           "team": "Alavés",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "played": 15,
@@ -2304,7 +2267,7 @@
           "points": 20
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Racing Santander",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "played": 15,
@@ -2315,7 +2278,7 @@
           "points": 20
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Athletic Club",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "played": 13,
@@ -2324,17 +2287,6 @@
           "losses": 4,
           "goalDiff": 4,
           "points": 19
-        },
-        {
-          "rank": 10,
-          "team": "Villarreal",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "played": 14,
-          "wins": 5,
-          "draws": 3,
-          "losses": 6,
-          "goalDiff": 2,
-          "points": 18
         },
         {
           "rank": 11,
@@ -2349,6 +2301,17 @@
         },
         {
           "rank": 12,
+          "team": "Rayo Vallecano",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "played": 14,
+          "wins": 5,
+          "draws": 3,
+          "losses": 6,
+          "goalDiff": -5,
+          "points": 18
+        },
+        {
+          "rank": 13,
           "team": "Espanyol",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "played": 15,
@@ -2359,7 +2322,7 @@
           "points": 17
         },
         {
-          "rank": 13,
+          "rank": 14,
           "team": "Osasuna",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
           "played": 14,
@@ -2370,25 +2333,14 @@
           "points": 16
         },
         {
-          "rank": 14,
-          "team": "Rayo Vallecano",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "played": 13,
-          "wins": 4,
-          "draws": 3,
-          "losses": 6,
-          "goalDiff": -6,
-          "points": 15
-        },
-        {
           "rank": 15,
           "team": "Celta Vigo",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "played": 14,
+          "played": 15,
           "wins": 2,
           "draws": 7,
-          "losses": 5,
-          "goalDiff": -2,
+          "losses": 6,
+          "goalDiff": -5,
           "points": 13
         },
         {
@@ -2417,11 +2369,11 @@
           "rank": 18,
           "team": "Levante",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "played": 14,
+          "played": 15,
           "wins": 2,
           "draws": 6,
-          "losses": 6,
-          "goalDiff": -7,
+          "losses": 7,
+          "goalDiff": -8,
           "points": 12
         },
         {
@@ -2447,7 +2399,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-05T16:52:06.067Z"
+      "verifiedAt": "2026-12-05T22:56:34.546Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -2455,22 +2407,6 @@
       "espn": "ger.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
       "games": [
-        {
-          "eventId": "401884729",
-          "date": "2026-11-21T17:30Z",
-          "displayTime": "",
-          "home": "Schalke 04",
-          "away": "VfB Stuttgart",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "Veltins Arena",
-          "competition": "Bundesliga",
-          "category": "Germany"
-        },
         {
           "eventId": "401884733",
           "date": "2026-11-22T14:30Z",
@@ -2751,10 +2687,10 @@
           "away": "Werder Bremen",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "2",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Deutsche Bank Park",
           "competition": "Bundesliga",
           "category": "Germany"
@@ -3140,15 +3076,26 @@
           "rank": 6,
           "team": "Werder Bremen",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "played": 11,
+          "played": 12,
           "wins": 5,
           "draws": 4,
-          "losses": 2,
-          "goalDiff": 6,
+          "losses": 3,
+          "goalDiff": 5,
           "points": 19
         },
         {
           "rank": 7,
+          "team": "Eintracht Frankfurt",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "played": 12,
+          "wins": 5,
+          "draws": 4,
+          "losses": 3,
+          "goalDiff": -3,
+          "points": 19
+        },
+        {
+          "rank": 8,
           "team": "FC Augsburg",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
           "played": 12,
@@ -3159,7 +3106,7 @@
           "points": 18
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Mainz",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
           "played": 12,
@@ -3167,17 +3114,6 @@
           "draws": 1,
           "losses": 6,
           "goalDiff": 0,
-          "points": 16
-        },
-        {
-          "rank": 9,
-          "team": "Eintracht Frankfurt",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "played": 11,
-          "wins": 4,
-          "draws": 4,
-          "losses": 3,
-          "goalDiff": -4,
           "points": 16
         },
         {
@@ -3280,7 +3216,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-05T16:52:06.240Z"
+      "verifiedAt": "2026-12-05T22:56:34.688Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -3288,38 +3224,6 @@
       "espn": "ita.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "games": [
-        {
-          "eventId": "401874967",
-          "date": "2026-11-21T17:00Z",
-          "displayTime": "",
-          "home": "Parma",
-          "away": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "homeScore": "1",
-          "awayScore": "5",
-          "state": "final",
-          "status": "FT",
-          "venue": "Ennio Tardini",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
-        {
-          "eventId": "401875067",
-          "date": "2026-11-21T19:45Z",
-          "displayTime": "",
-          "home": "Napoli",
-          "away": "Torino",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "homeScore": "1",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "Stadio Diego Armando Maradona",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
         {
           "eventId": "401875008",
           "date": "2026-11-22T11:30Z",
@@ -3616,10 +3520,10 @@
           "away": "Internazionale",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "4",
+          "awayScore": "4",
+          "state": "final",
+          "status": "FT",
           "venue": "Stadio Benito Stirpe",
           "competition": "Serie A",
           "category": "Italy"
@@ -3633,9 +3537,9 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Stadio Diego Armando Maradona",
           "competition": "Serie A",
           "category": "Italy"
@@ -4084,12 +3988,12 @@
           "rank": 3,
           "team": "Internazionale",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "played": 13,
+          "played": 14,
           "wins": 10,
-          "draws": 2,
+          "draws": 3,
           "losses": 1,
           "goalDiff": 19,
-          "points": 32
+          "points": 33
         },
         {
           "rank": 4,
@@ -4117,12 +4021,12 @@
           "rank": 6,
           "team": "Frosinone",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-          "played": 13,
+          "played": 14,
           "wins": 7,
-          "draws": 2,
+          "draws": 3,
           "losses": 4,
           "goalDiff": 8,
-          "points": 23
+          "points": 24
         },
         {
           "rank": 7,
@@ -4150,11 +4054,11 @@
           "rank": 9,
           "team": "Napoli",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "played": 13,
+          "played": 14,
           "wins": 5,
           "draws": 4,
-          "losses": 4,
-          "goalDiff": 5,
+          "losses": 5,
+          "goalDiff": 4,
           "points": 19
         },
         {
@@ -4216,12 +4120,12 @@
           "rank": 15,
           "team": "Lecce",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "played": 13,
-          "wins": 3,
+          "played": 14,
+          "wins": 4,
           "draws": 1,
           "losses": 9,
-          "goalDiff": -14,
-          "points": 10
+          "goalDiff": -13,
+          "points": 13
         },
         {
           "rank": 16,
@@ -4279,7 +4183,7 @@
           "points": 7
         }
       ],
-      "verifiedAt": "2026-12-05T16:52:06.412Z"
+      "verifiedAt": "2026-12-05T22:56:34.844Z"
     }
   }
 }
