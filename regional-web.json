@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:03:52+08:00",
+  "updated_at": "2026-12-06T18:22:01+08:00",
   "refresh_minutes": 15,
   "leagues": {
     "pba": {
@@ -299,7 +299,7 @@
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-06T10:03:06+08:00"
+          "lastSlowCheckAt": "2026-12-06T18:21:14+08:00"
         },
         "failClosed": true
       }
@@ -1072,7 +1072,7 @@
       "standings": [
         {
           "team": "UP Fighting Maroons",
-          "wins": 10,
+          "wins": 11,
           "losses": 4
         },
         {
@@ -1081,14 +1081,14 @@
           "losses": 5
         },
         {
-          "team": "De La Salle Green Archers",
+          "team": "NU Bulldogs",
           "wins": 9,
           "losses": 6
         },
         {
-          "team": "NU Bulldogs",
+          "team": "De La Salle Green Archers",
           "wins": 9,
-          "losses": 6
+          "losses": 7
         },
         {
           "team": "UST Growling Tigers",
@@ -1113,19 +1113,6 @@
       ],
       "games": [
         {
-          "eventId": "web-uaap-scheduled-7",
-          "date": "2026-12-06T14:30:00+08:00",
-          "displayTime": "Dec 6 · 2:30 PM",
-          "away": "De La Salle Green Archers",
-          "home": "UP Fighting Maroons",
-          "awayScore": "—",
-          "homeScore": "—",
-          "status": "Scheduled",
-          "state": "scheduled",
-          "sourceName": "SkedCheck",
-          "sourceUrl": "https://skedcheck.com/uaap-mens-basketball-schedule-scores/"
-        },
-        {
           "eventId": "web-uaap-scheduled-8",
           "date": "2026-12-06T18:00:00+08:00",
           "displayTime": "Dec 6 · 6:00 PM",
@@ -1137,6 +1124,19 @@
           "state": "scheduled",
           "sourceName": "SkedCheck",
           "sourceUrl": "https://skedcheck.com/uaap-mens-basketball-schedule-scores/"
+        },
+        {
+          "eventId": "uaap-live-61",
+          "date": "2026-12-06T14:30:00+08:00",
+          "displayTime": "Dec 6 · Final",
+          "away": "De La Salle Green Archers",
+          "home": "UP Fighting Maroons",
+          "awayScore": "69",
+          "homeScore": "71",
+          "status": "Final",
+          "state": "final",
+          "sourceName": "UAAP Live Stats",
+          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=61"
         },
         {
           "eventId": "uaap-live-59",
@@ -1280,19 +1280,6 @@
           "state": "final",
           "sourceName": "UAAP Live Stats",
           "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=49"
-        },
-        {
-          "eventId": "uaap-live-48",
-          "date": "2026-11-14T14:30:00+08:00",
-          "displayTime": "Nov 14 · Final",
-          "away": "NU Bulldogs",
-          "home": "UE Red Warriors",
-          "awayScore": "91",
-          "homeScore": "74",
-          "status": "Final",
-          "state": "final",
-          "sourceName": "UAAP Live Stats",
-          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=48"
         }
       ],
       "automation": {
@@ -1307,14 +1294,14 @@
           "gameDay": true,
           "todayGameCount": 2,
           "todayGames": [
-            "web-uaap-scheduled-7",
-            "web-uaap-scheduled-8"
+            "web-uaap-scheduled-8",
+            "uaap-live-61"
           ],
-          "nextGameAt": "2026-12-06T14:30:00+08:00",
+          "nextGameAt": "",
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-06T10:03:41+08:00"
+          "lastSlowCheckAt": "2026-12-06T18:21:47+08:00"
         },
         "failClosed": true
       }
@@ -1338,7 +1325,7 @@
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-06T10:03:06+08:00"
+        "lastSlowCheckAt": "2026-12-06T18:21:14+08:00"
       },
       "failClosed": true
     },
@@ -1354,14 +1341,14 @@
         "gameDay": true,
         "todayGameCount": 2,
         "todayGames": [
-          "web-uaap-scheduled-7",
-          "web-uaap-scheduled-8"
+          "web-uaap-scheduled-8",
+          "uaap-live-61"
         ],
-        "nextGameAt": "2026-12-06T14:30:00+08:00",
+        "nextGameAt": "",
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-06T10:03:41+08:00"
+        "lastSlowCheckAt": "2026-12-06T18:21:47+08:00"
       },
       "failClosed": true
     }
