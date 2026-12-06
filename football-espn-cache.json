@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-06T03:45:03.087Z",
+  "updatedAt": "2026-12-06T12:41:08.011Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -1400,7 +1400,7 @@
           "points": 8
         }
       ],
-      "verifiedAt": "2026-12-06T03:45:01.944Z"
+      "verifiedAt": "2026-12-06T12:41:07.641Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -2399,7 +2399,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-06T03:45:02.265Z"
+      "verifiedAt": "2026-12-06T12:41:07.776Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -3216,7 +3216,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-06T03:45:02.705Z"
+      "verifiedAt": "2026-12-06T12:41:07.898Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -3224,22 +3224,6 @@
       "espn": "ita.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "games": [
-        {
-          "eventId": "401875008",
-          "date": "2026-11-22T11:30Z",
-          "displayTime": "",
-          "home": "Juventus",
-          "away": "Venezia",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-          "homeScore": "4",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "Allianz Stadium",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
         {
           "eventId": "401875047",
           "date": "2026-11-22T14:00Z",
@@ -3552,10 +3536,10 @@
           "away": "Torino",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "1",
+          "awayScore": "1",
+          "state": "live",
+          "status": "51'",
           "venue": "Stadio Luigi Ferraris",
           "competition": "Serie A",
           "category": "Italy"
@@ -4183,7 +4167,7 @@
           "points": 7
         }
       ],
-      "verifiedAt": "2026-12-06T03:45:03.087Z"
+      "verifiedAt": "2026-12-06T12:41:08.011Z"
     }
   }
 }
