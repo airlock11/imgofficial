@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:22:01+08:00",
+  "updated_at": "2026-12-07T02:49:58+08:00",
   "refresh_minutes": 15,
   "leagues": {
     "pba": {
@@ -299,7 +299,7 @@
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-06T18:21:14+08:00"
+          "lastSlowCheckAt": "2026-12-07T02:49:14+08:00"
         },
         "failClosed": true
       }
@@ -1077,16 +1077,16 @@
         },
         {
           "team": "FEU Tamaraws",
-          "wins": 10,
+          "wins": 11,
           "losses": 5
         },
         {
-          "team": "NU Bulldogs",
+          "team": "De La Salle Green Archers",
           "wins": 9,
-          "losses": 6
+          "losses": 7
         },
         {
-          "team": "De La Salle Green Archers",
+          "team": "NU Bulldogs",
           "wins": 9,
           "losses": 7
         },
@@ -1113,17 +1113,17 @@
       ],
       "games": [
         {
-          "eventId": "web-uaap-scheduled-8",
+          "eventId": "uaap-live-62",
           "date": "2026-12-06T18:00:00+08:00",
-          "displayTime": "Dec 6 · 6:00 PM",
-          "away": "NU Bulldogs",
-          "home": "FEU Tamaraws",
-          "awayScore": "—",
-          "homeScore": "—",
-          "status": "Scheduled",
-          "state": "scheduled",
-          "sourceName": "SkedCheck",
-          "sourceUrl": "https://skedcheck.com/uaap-mens-basketball-schedule-scores/"
+          "displayTime": "Dec 6 · Final",
+          "away": "FEU Tamaraws",
+          "home": "NU Bulldogs",
+          "awayScore": "77",
+          "homeScore": "74",
+          "status": "Final",
+          "state": "final",
+          "sourceName": "UAAP Live Stats",
+          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=62"
         },
         {
           "eventId": "uaap-live-61",
@@ -1267,41 +1267,25 @@
           "state": "final",
           "sourceName": "UAAP Live Stats",
           "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=50"
-        },
-        {
-          "eventId": "uaap-live-49",
-          "date": "2026-11-14T17:00:00+08:00",
-          "displayTime": "Nov 14 · Final",
-          "away": "UP Fighting Maroons",
-          "home": "FEU Tamaraws",
-          "awayScore": "68",
-          "homeScore": "71",
-          "status": "Final",
-          "state": "final",
-          "sourceName": "UAAP Live Stats",
-          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=49"
         }
       ],
       "automation": {
         "enabled": true,
-        "mode": "game-day",
-        "dataRefreshMinutes": 15,
-        "livestreamRefreshMinutes": 5,
+        "mode": "idle",
+        "dataRefreshMinutes": 180,
+        "livestreamRefreshMinutes": 0,
         "scheduleAware": {
           "enabled": true,
           "timezone": "Asia/Manila",
-          "mode": "game-day",
-          "gameDay": true,
-          "todayGameCount": 2,
-          "todayGames": [
-            "web-uaap-scheduled-8",
-            "uaap-live-61"
-          ],
+          "mode": "idle",
+          "gameDay": false,
+          "todayGameCount": 0,
+          "todayGames": [],
           "nextGameAt": "",
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-06T18:21:47+08:00"
+          "lastSlowCheckAt": "2026-12-07T02:49:44+08:00"
         },
         "failClosed": true
       }
@@ -1325,30 +1309,27 @@
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-06T18:21:14+08:00"
+        "lastSlowCheckAt": "2026-12-07T02:49:14+08:00"
       },
       "failClosed": true
     },
     "uaap": {
       "enabled": true,
-      "mode": "game-day",
-      "dataRefreshMinutes": 15,
-      "livestreamRefreshMinutes": 5,
+      "mode": "idle",
+      "dataRefreshMinutes": 180,
+      "livestreamRefreshMinutes": 0,
       "scheduleAware": {
         "enabled": true,
         "timezone": "Asia/Manila",
-        "mode": "game-day",
-        "gameDay": true,
-        "todayGameCount": 2,
-        "todayGames": [
-          "web-uaap-scheduled-8",
-          "uaap-live-61"
-        ],
+        "mode": "idle",
+        "gameDay": false,
+        "todayGameCount": 0,
+        "todayGames": [],
         "nextGameAt": "",
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-06T18:21:47+08:00"
+        "lastSlowCheckAt": "2026-12-07T02:49:44+08:00"
       },
       "failClosed": true
     }
