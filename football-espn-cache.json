@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-07T11:55:56.073Z",
+  "updatedAt": "2026-12-08T01:32:19.175Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -9,22 +9,6 @@
       "espn": "eng.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "games": [
-        {
-          "eventId": "401879237",
-          "date": "2026-11-23T20:00Z",
-          "displayTime": "",
-          "home": "Brentford",
-          "away": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "homeScore": "4",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "Gtech Community Stadium",
-          "competition": "Premier League",
-          "category": "England"
-        },
         {
           "eventId": "401879225",
           "date": "2026-11-27T20:00Z",
@@ -1368,7 +1352,7 @@
           "points": 8
         }
       ],
-      "verifiedAt": "2026-12-07T11:55:55.423Z"
+      "verifiedAt": "2026-12-08T01:32:18.479Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -1376,22 +1360,6 @@
       "espn": "esp.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "games": [
-        {
-          "eventId": "401882802",
-          "date": "2026-11-23T20:00Z",
-          "displayTime": "",
-          "home": "Levante",
-          "away": "Elche",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "homeScore": "1",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Estadi Ciutat de València",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
         {
           "eventId": "401882791",
           "date": "2026-11-27T20:00Z",
@@ -1736,10 +1704,10 @@
           "away": "Málaga",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "6",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Ramón Sánchez Pizjuán Stadium",
           "competition": "La Liga",
           "category": "Spain"
@@ -2130,12 +2098,12 @@
           "rank": 5,
           "team": "Sevilla",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "played": 14,
-          "wins": 6,
+          "played": 15,
+          "wins": 7,
           "draws": 4,
           "losses": 4,
-          "goalDiff": 0,
-          "points": 22
+          "goalDiff": 5,
+          "points": 25
         },
         {
           "rank": 6,
@@ -2295,15 +2263,15 @@
           "rank": 20,
           "team": "Málaga",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "played": 14,
+          "played": 15,
           "wins": 0,
           "draws": 5,
-          "losses": 9,
-          "goalDiff": -16,
+          "losses": 10,
+          "goalDiff": -21,
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-07T11:55:55.796Z"
+      "verifiedAt": "2026-12-08T01:32:18.734Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -3088,7 +3056,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-07T11:55:55.941Z"
+      "verifiedAt": "2026-12-08T01:32:18.909Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -3096,22 +3064,6 @@
       "espn": "ita.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "games": [
-        {
-          "eventId": "401875009",
-          "date": "2026-11-23T19:45Z",
-          "displayTime": "",
-          "home": "Monza",
-          "away": "Fiorentina",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "homeScore": "3",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "U-Power Stadium",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
         {
           "eventId": "401875004",
           "date": "2026-11-27T19:45Z",
@@ -3408,10 +3360,10 @@
           "away": "Sassuolo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "2",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Stadio Pier Luigi Penzo",
           "competition": "Serie A",
           "category": "Italy"
@@ -3424,10 +3376,10 @@
           "away": "Cagliari",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "3",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Stadio Artemio Franchi",
           "competition": "Serie A",
           "category": "Italy"
@@ -3879,11 +3831,11 @@
           "rank": 12,
           "team": "Cagliari",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "played": 13,
+          "played": 14,
           "wins": 5,
           "draws": 1,
-          "losses": 7,
-          "goalDiff": -8,
+          "losses": 8,
+          "goalDiff": -10,
           "points": 16
         },
         {
@@ -3923,26 +3875,37 @@
           "rank": 16,
           "team": "Fiorentina",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "played": 13,
-          "wins": 2,
+          "played": 14,
+          "wins": 3,
           "draws": 3,
           "losses": 8,
-          "goalDiff": -12,
-          "points": 9
+          "goalDiff": -10,
+          "points": 12
         },
         {
           "rank": 17,
-          "team": "Sassuolo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "played": 13,
-          "wins": 2,
-          "draws": 3,
-          "losses": 8,
-          "goalDiff": -15,
-          "points": 9
+          "team": "Venezia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "played": 14,
+          "wins": 3,
+          "draws": 1,
+          "losses": 10,
+          "goalDiff": -16,
+          "points": 10
         },
         {
           "rank": 18,
+          "team": "Sassuolo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "played": 14,
+          "wins": 2,
+          "draws": 3,
+          "losses": 9,
+          "goalDiff": -16,
+          "points": 9
+        },
+        {
+          "rank": 19,
           "team": "Udinese",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
           "played": 14,
@@ -3953,7 +3916,7 @@
           "points": 9
         },
         {
-          "rank": 19,
+          "rank": 20,
           "team": "Parma",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
           "played": 14,
@@ -3962,20 +3925,9 @@
           "losses": 10,
           "goalDiff": -16,
           "points": 8
-        },
-        {
-          "rank": 20,
-          "team": "Venezia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-          "played": 13,
-          "wins": 2,
-          "draws": 1,
-          "losses": 10,
-          "goalDiff": -17,
-          "points": 7
         }
       ],
-      "verifiedAt": "2026-12-07T11:55:56.073Z"
+      "verifiedAt": "2026-12-08T01:32:19.174Z"
     }
   }
 }
