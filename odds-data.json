@@ -1,299 +1,11 @@
 {
-  "updated_at": "2026-12-12T03:44:35+00:00",
+  "updated_at": "2026-12-12T18:59:39+00:00",
   "provider": "OddsPapi + The Odds API",
   "bookmaker": "Multiple",
   "refresh_mode": "routine-6h",
   "pba_fast_window": false,
   "leagues": {
     "laliga": [
-      {
-        "eventId": "id1000000872478776",
-        "date": "2026-12-12T13:00:00.000Z",
-        "home": "Levante UD",
-        "away": "Deportivo Alaves",
-        "participant1Id": 2849,
-        "participant2Id": 2885,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "2.75",
-            "away": "2.5",
-            "draw": "3.4"
-          }
-        ]
-      },
-      {
-        "eventId": "1f5686124b17d6802d5f8ed5cbbfa1b1",
-        "date": "2026-12-12T13:00:00Z",
-        "home": "Levante",
-        "away": "Alavés",
-        "participant1Id": null,
-        "participant2Id": null,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "2.75",
-            "away": "2.6",
-            "draw": "3.35"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "2.75",
-            "away": "2.55",
-            "draw": "3.3"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "2.8",
-            "away": "2.55",
-            "draw": "3.25"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "2.75",
-            "away": "2.55",
-            "draw": "3.35"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "2.83",
-            "away": "2.57",
-            "draw": "3.41"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "2.83",
-            "away": "2.57",
-            "draw": "3.41"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "2.75",
-            "away": "2.5",
-            "draw": "3.4"
-          },
-          {
-            "provider": "BetUS",
-            "details": "—",
-            "total": "—",
-            "home": "2.75",
-            "away": "2.6",
-            "draw": "3.4"
-          }
-        ]
-      },
-      {
-        "eventId": "id1000000872478784",
-        "date": "2026-12-12T15:15:00.000Z",
-        "home": "Villarreal CF",
-        "away": "Rayo Vallecano",
-        "participant1Id": 2819,
-        "participant2Id": 2818,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "1.6",
-            "away": "5.25",
-            "draw": "4.1"
-          }
-        ]
-      },
-      {
-        "eventId": "b98705db1a69c7166527803c3fb333fb",
-        "date": "2026-12-12T15:15:00Z",
-        "home": "Villarreal",
-        "away": "Rayo Vallecano",
-        "participant1Id": null,
-        "participant2Id": null,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "1.62",
-            "away": "5.0",
-            "draw": "4.3"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "1.62",
-            "away": "5.0",
-            "draw": "4.3"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "1.57",
-            "away": "5.25",
-            "draw": "4.3"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "1.6",
-            "away": "5.1",
-            "draw": "4.3"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.62",
-            "away": "5.23",
-            "draw": "4.41"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.62",
-            "away": "5.23",
-            "draw": "4.41"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "1.67",
-            "away": "4.6",
-            "draw": "4.2"
-          },
-          {
-            "provider": "BetUS",
-            "details": "—",
-            "total": "—",
-            "home": "1.67",
-            "away": "4.8",
-            "draw": "4.35"
-          }
-        ]
-      },
-      {
-        "eventId": "id1000000872478778",
-        "date": "2026-12-12T17:30:00.000Z",
-        "home": "Malaga CF",
-        "away": "FC Barcelona",
-        "participant1Id": 2830,
-        "participant2Id": 2817,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "17.0",
-            "away": "1.12",
-            "draw": "10.0"
-          }
-        ]
-      },
-      {
-        "eventId": "a0779dbc294bff027431b9ab20c1ef45",
-        "date": "2026-12-12T17:30:00Z",
-        "home": "Málaga",
-        "away": "Barcelona",
-        "participant1Id": null,
-        "participant2Id": null,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "16.0",
-            "away": "1.11",
-            "draw": "11.0"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "18.0",
-            "away": "1.11",
-            "draw": "11.0"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "19.0",
-            "away": "1.11",
-            "draw": "10.0"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "14.0",
-            "away": "1.12",
-            "draw": "10.75"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "16.5",
-            "away": "1.13",
-            "draw": "11.5"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "16.5",
-            "away": "1.13",
-            "draw": "11.5"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "16.0",
-            "away": "1.12",
-            "draw": "11.5"
-          },
-          {
-            "provider": "BetUS",
-            "details": "—",
-            "total": "—",
-            "home": "15.65",
-            "away": "1.13",
-            "draw": "10.4"
-          }
-        ]
-      },
       {
         "eventId": "id1000000872478768",
         "date": "2026-12-12T20:00:00.000Z",
@@ -308,9 +20,9 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "1.45",
-            "away": "5.75",
-            "draw": "5.0"
+            "home": "1.42",
+            "away": "6.0",
+            "draw": "5.25"
           }
         ]
       },
@@ -328,65 +40,65 @@
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.49",
-            "away": "5.5",
-            "draw": "5.0"
+            "home": "1.43",
+            "away": "6.0",
+            "draw": "5.25"
           },
           {
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.48",
-            "away": "5.7",
-            "draw": "5.2"
+            "home": "1.42",
+            "away": "6.0",
+            "draw": "5.4"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.45",
-            "away": "5.8",
-            "draw": "5.1"
+            "home": "1.43",
+            "away": "6.25",
+            "draw": "4.8"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "1.49",
-            "away": "5.5",
-            "draw": "5.0"
+            "home": "1.42",
+            "away": "6.25",
+            "draw": "5.25"
           },
           {
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "1.5",
-            "away": "5.7",
-            "draw": "5.19"
+            "home": "1.45",
+            "away": "6.26",
+            "draw": "5.37"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "1.5",
-            "away": "5.7",
-            "draw": "5.19"
+            "home": "1.45",
+            "away": "6.26",
+            "draw": "5.37"
           },
           {
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "1.48",
-            "away": "5.25",
-            "draw": "5.0"
+            "home": "1.45",
+            "away": "5.5",
+            "draw": "5.5"
           },
           {
             "provider": "BetUS",
             "details": "—",
             "total": "—",
-            "home": "1.51",
-            "away": "5.66",
-            "draw": "5.15"
+            "home": "1.42",
+            "away": "6.27",
+            "draw": "5.61"
           }
         ]
       },
@@ -404,9 +116,9 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "1.33",
-            "away": "9.0",
-            "draw": "5.25"
+            "home": "1.36",
+            "away": "8.0",
+            "draw": "5.0"
           }
         ]
       },
@@ -424,57 +136,57 @@
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.32",
-            "away": "9.0",
-            "draw": "5.5"
+            "home": "1.34",
+            "away": "8.5",
+            "draw": "5.25"
           },
           {
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "1.34",
-            "away": "8.75",
-            "draw": "5.25"
+            "home": "1.36",
+            "away": "8.25",
+            "draw": "5.0"
           },
           {
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.31",
+            "home": "1.33",
             "away": "9.0",
-            "draw": "5.5"
+            "draw": "5.2"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.32",
-            "away": "9.5",
-            "draw": "5.25"
+            "home": "1.34",
+            "away": "9.0",
+            "draw": "5.0"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "1.32",
-            "away": "8.75",
-            "draw": "5.5"
+            "home": "1.34",
+            "away": "8.25",
+            "draw": "5.25"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "1.33",
-            "away": "9.35",
-            "draw": "5.6"
+            "home": "1.36",
+            "away": "8.85",
+            "draw": "5.35"
           },
           {
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "1.33",
-            "away": "9.35",
-            "draw": "5.6"
+            "home": "1.36",
+            "away": "8.85",
+            "draw": "5.35"
           },
           {
             "provider": "BetUS",
@@ -520,9 +232,9 @@
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "3.4",
-            "away": "2.15",
-            "draw": "3.45"
+            "home": "3.3",
+            "away": "2.2",
+            "draw": "3.5"
           },
           {
             "provider": "FanDuel",
@@ -537,7 +249,7 @@
             "details": "—",
             "total": "—",
             "home": "3.3",
-            "away": "2.18",
+            "away": "2.17",
             "draw": "3.4"
           },
           {
@@ -546,15 +258,15 @@
             "total": "—",
             "home": "3.3",
             "away": "2.17",
-            "draw": "3.4"
+            "draw": "3.45"
           },
           {
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "3.2",
-            "away": "2.25",
-            "draw": "3.3"
+            "home": "3.25",
+            "away": "2.2",
+            "draw": "3.4"
           },
           {
             "provider": "BetOnline.ag",
@@ -708,24 +420,24 @@
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.11",
-            "away": "19.0",
+            "home": "1.1",
+            "away": "20.0",
             "draw": "11.0"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.13",
+            "home": "1.12",
             "away": "17.0",
-            "draw": "9.0"
+            "draw": "9.5"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
             "home": "1.12",
-            "away": "17.0",
+            "away": "16.0",
             "draw": "10.0"
           },
           {
@@ -812,17 +524,17 @@
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "2.6",
-            "away": "2.75",
-            "draw": "3.25"
+            "home": "2.55",
+            "away": "2.88",
+            "draw": "3.15"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "2.59",
-            "away": "2.9",
-            "draw": "3.1"
+            "home": "2.6",
+            "away": "2.88",
+            "draw": "3.12"
           },
           {
             "provider": "BetMGM",
@@ -844,17 +556,17 @@
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "2.6",
-            "away": "2.99",
-            "draw": "3.16"
+            "home": "2.62",
+            "away": "2.95",
+            "draw": "3.18"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "2.6",
-            "away": "2.99",
-            "draw": "3.16"
+            "home": "2.62",
+            "away": "2.95",
+            "draw": "3.18"
           }
         ]
       },
@@ -941,308 +653,186 @@
             "draw": "3.4"
           }
         ]
-      }
-    ],
-    "epl": [
-      {
-        "eventId": "id1000001772221484",
-        "date": "2026-12-12T15:00:00.000Z",
-        "home": "Fulham FC",
-        "away": "Brentford FC",
-        "participant1Id": 43,
-        "participant2Id": 50,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "3.25",
-            "away": "2.2",
-            "draw": "3.4"
-          }
-        ]
       },
       {
-        "eventId": "id1000001772221488",
-        "date": "2026-12-12T15:00:00.000Z",
-        "home": "Ipswich Town",
-        "away": "Newcastle United",
-        "participant1Id": 32,
-        "participant2Id": 39,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "3.6",
-            "away": "2.0",
-            "draw": "3.6"
-          },
-          {
-            "provider": "MyBookie.ag",
-            "details": "—",
-            "total": "—",
-            "home": "3.55",
-            "away": "2.01",
-            "draw": "3.55"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "3.6",
-            "away": "2.05",
-            "draw": "3.5"
-          },
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "3.65",
-            "away": "2.05",
-            "draw": "3.55"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "3.55",
-            "away": "2.02",
-            "draw": "3.65"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "3.4",
-            "away": "1.98",
-            "draw": "3.7"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "3.76",
-            "away": "2.04",
-            "draw": "3.58"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "3.76",
-            "away": "2.04",
-            "draw": "3.58"
-          },
-          {
-            "provider": "BetUS",
-            "details": "—",
-            "total": "—",
-            "home": "3.55",
-            "away": "2.05",
-            "draw": "3.65"
-          }
-        ]
-      },
-      {
-        "eventId": "id1000001772221490",
-        "date": "2026-12-12T15:00:00.000Z",
-        "home": "Liverpool FC",
-        "away": "Leeds United",
-        "participant1Id": 44,
-        "participant2Id": 34,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "1.95",
-            "away": "3.8",
-            "draw": "3.6"
-          }
-        ]
-      },
-      {
-        "eventId": "801891db3ea7475f18fd0a6454759397",
-        "date": "2026-12-12T15:00:00Z",
-        "home": "Fulham",
-        "away": "Brentford",
+        "eventId": "3e1b08cd98612c721defb58a375b1920",
+        "date": "2026-12-19T15:15:00Z",
+        "home": "Valencia",
+        "away": "Espanyol",
         "participant1Id": null,
         "participant2Id": null,
         "homeLogo": "",
         "awayLogo": "",
         "oddsList": [
           {
-            "provider": "MyBookie.ag",
+            "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "3.14",
-            "away": "2.22",
-            "draw": "3.42"
+            "home": "2.15",
+            "away": "3.4",
+            "draw": "3.2"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "3.15",
-            "away": "2.25",
-            "draw": "3.5"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "3.2",
-            "away": "2.2",
-            "draw": "3.5"
+            "home": "2.2",
+            "away": "3.45",
+            "draw": "3.25"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "3.15",
-            "away": "2.25",
-            "draw": "3.5"
+            "home": "2.15",
+            "away": "3.4",
+            "draw": "3.3"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "3.15",
-            "away": "2.2",
-            "draw": "3.5"
-          },
+            "home": "2.17",
+            "away": "3.35",
+            "draw": "3.35"
+          }
+        ]
+      },
+      {
+        "eventId": "id1000000872478798",
+        "date": "2026-12-19T17:30:00.000Z",
+        "home": "CA Osasuna",
+        "away": "Villarreal CF",
+        "participant1Id": 2820,
+        "participant2Id": 2819,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
           {
-            "provider": "BetMGM",
+            "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "3.0",
-            "away": "2.15",
-            "draw": "3.6"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "3.25",
-            "away": "2.23",
-            "draw": "3.58"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "3.25",
-            "away": "2.23",
-            "draw": "3.58"
-          },
-          {
-            "provider": "BetUS",
-            "details": "—",
-            "total": "—",
-            "home": "3.05",
-            "away": "2.28",
+            "home": "2.87",
+            "away": "2.35",
             "draw": "3.5"
           }
         ]
       },
       {
-        "eventId": "6531f078db2bf0b53d3ea3c067f0ea9d",
-        "date": "2026-12-12T15:00:00Z",
-        "home": "Liverpool",
-        "away": "Leeds United",
+        "eventId": "031ed5df797e224f00ff459e454c7013",
+        "date": "2026-12-19T17:30:00Z",
+        "home": "CA Osasuna",
+        "away": "Villarreal",
         "participant1Id": null,
         "participant2Id": null,
         "homeLogo": "",
         "awayLogo": "",
         "oddsList": [
           {
-            "provider": "MyBookie.ag",
+            "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.95",
-            "away": "3.65",
+            "home": "2.75",
+            "away": "2.4",
             "draw": "3.6"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "1.95",
-            "away": "3.7",
-            "draw": "3.7"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "1.95",
-            "away": "3.8",
+            "home": "2.76",
+            "away": "2.42",
             "draw": "3.6"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.95",
-            "away": "3.7",
-            "draw": "3.75"
+            "home": "2.75",
+            "away": "2.4",
+            "draw": "3.65"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.93",
-            "away": "3.8",
-            "draw": "3.7"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "1.89",
-            "away": "3.6",
-            "draw": "3.8"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.99",
-            "away": "3.78",
-            "draw": "3.73"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.99",
-            "away": "3.78",
-            "draw": "3.73"
-          },
-          {
-            "provider": "BetUS",
-            "details": "—",
-            "total": "—",
-            "home": "1.93",
-            "away": "3.84",
-            "draw": "3.8"
+            "home": "2.85",
+            "away": "2.35",
+            "draw": "3.55"
           }
         ]
       },
       {
-        "eventId": "id1000001772221492",
-        "date": "2026-12-12T17:30:00.000Z",
-        "home": "Manchester City",
-        "away": "Chelsea FC",
-        "participant1Id": 17,
-        "participant2Id": 38,
+        "eventId": "id1000000872478794",
+        "date": "2026-12-19T20:00:00.000Z",
+        "home": "FC Barcelona",
+        "away": "Real Sociedad San Sebastian",
+        "participant1Id": 2817,
+        "participant2Id": 2824,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.14",
+            "away": "15.0",
+            "draw": "7.5"
+          }
+        ]
+      },
+      {
+        "eventId": "c12d606772a0fb6a8391f1fb99b89f91",
+        "date": "2026-12-19T20:00:00Z",
+        "home": "Barcelona",
+        "away": "Real Sociedad",
+        "participant1Id": null,
+        "participant2Id": null,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.12",
+            "away": "14.0",
+            "draw": "10.5"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "1.1",
+            "away": "12.0",
+            "draw": "9.5"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.13",
+            "away": "14.0",
+            "draw": "10.0"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.13",
+            "away": "17.0",
+            "draw": "9.5"
+          }
+        ]
+      },
+      {
+        "eventId": "id1000000872478800",
+        "date": "2026-12-20T13:00:00.000Z",
+        "home": "Rayo Vallecano",
+        "away": "Malaga CF",
+        "participant1Id": 2818,
+        "participant2Id": 2830,
         "homeLogo": "",
         "awayLogo": "",
         "oddsList": [
@@ -1251,11 +841,671 @@
             "details": "—",
             "total": "—",
             "home": "1.61",
-            "away": "4.75",
-            "draw": "4.33"
+            "away": "5.25",
+            "draw": "4.0"
+          }
+        ]
+      }
+    ],
+    "nba": [
+      {
+        "eventId": "id1100013273719856",
+        "date": "2026-12-12T22:00:00.000Z",
+        "home": "Memphis Grizzlies",
+        "away": "Milwaukee Bucks",
+        "participant1Id": 3415,
+        "participant2Id": 3410,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.27",
+            "away": "3.8"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "1.29",
+            "away": "3.75"
+          },
+          {
+            "provider": "BetOnline.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.28",
+            "away": "3.89"
+          },
+          {
+            "provider": "LowVig.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.28",
+            "away": "3.93"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.28",
+            "away": "3.87"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.29",
+            "away": "3.65"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.29",
+            "away": "3.75"
+          },
+          {
+            "provider": "BetMGM",
+            "details": "—",
+            "total": "—",
+            "home": "1.29",
+            "away": "3.8"
+          },
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.29",
+            "away": "3.7"
+          },
+          {
+            "provider": "BetUS",
+            "details": "—",
+            "total": "—",
+            "home": "1.28",
+            "away": "3.9"
           }
         ]
       },
+      {
+        "eventId": "id1100013273719858",
+        "date": "2026-12-13T00:00:00.000Z",
+        "home": "Washington Wizards",
+        "away": "Charlotte Hornets",
+        "participant1Id": 3431,
+        "participant2Id": 3430,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.93",
+            "away": "1.88"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "1.93",
+            "away": "1.93"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.94",
+            "away": "1.89"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.89",
+            "away": "1.92"
+          },
+          {
+            "provider": "LowVig.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.97",
+            "away": "1.88"
+          },
+          {
+            "provider": "BetOnline.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.95",
+            "away": "1.87"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.95",
+            "away": "1.87"
+          },
+          {
+            "provider": "BetMGM",
+            "details": "—",
+            "total": "—",
+            "home": "1.93",
+            "away": "1.91"
+          },
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.94",
+            "away": "1.87"
+          },
+          {
+            "provider": "BetUS",
+            "details": "—",
+            "total": "—",
+            "home": "1.95",
+            "away": "1.87"
+          }
+        ]
+      },
+      {
+        "eventId": "id1100013273719860",
+        "date": "2026-12-13T00:30:00.000Z",
+        "home": "Philadelphia 76ers",
+        "away": "Orlando Magic",
+        "participant1Id": 3420,
+        "participant2Id": 3437,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.71",
+            "away": "2.19"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "1.75",
+            "away": "2.14"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.74",
+            "away": "2.14"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.71",
+            "away": "2.16"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.74",
+            "away": "2.15"
+          },
+          {
+            "provider": "BetOnline.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.73",
+            "away": "2.17"
+          },
+          {
+            "provider": "LowVig.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.74",
+            "away": "2.19"
+          },
+          {
+            "provider": "BetMGM",
+            "details": "—",
+            "total": "—",
+            "home": "1.71",
+            "away": "2.15"
+          },
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.7",
+            "away": "2.16"
+          },
+          {
+            "provider": "BetUS",
+            "details": "—",
+            "total": "—",
+            "home": "1.73",
+            "away": "2.17"
+          }
+        ]
+      },
+      {
+        "eventId": "id1100013273719862",
+        "date": "2026-12-13T01:00:00.000Z",
+        "home": "Cleveland Cavaliers",
+        "away": "Golden State Warriors",
+        "participant1Id": 3432,
+        "participant2Id": 3428,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.68",
+            "away": "2.23"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "1.69",
+            "away": "2.22"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.7",
+            "away": "2.2"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.68",
+            "away": "2.23"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.69",
+            "away": "2.25"
+          },
+          {
+            "provider": "BetMGM",
+            "details": "—",
+            "total": "—",
+            "home": "1.69",
+            "away": "2.2"
+          },
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.67",
+            "away": "2.21"
+          },
+          {
+            "provider": "BetOnline.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.72",
+            "away": "2.19"
+          },
+          {
+            "provider": "LowVig.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.73",
+            "away": "2.21"
+          },
+          {
+            "provider": "BetUS",
+            "details": "—",
+            "total": "—",
+            "home": "1.72",
+            "away": "2.19"
+          }
+        ]
+      },
+      {
+        "eventId": "id1100013273719864",
+        "date": "2026-12-13T01:30:00.000Z",
+        "home": "Miami Heat",
+        "away": "New York Knicks",
+        "participant1Id": 3435,
+        "participant2Id": 3421,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.73",
+            "away": "2.16"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "1.75",
+            "away": "2.14"
+          },
+          {
+            "provider": "LowVig.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.74",
+            "away": "2.19"
+          },
+          {
+            "provider": "BetOnline.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.73",
+            "away": "2.17"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.74",
+            "away": "2.14"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.73",
+            "away": "2.12"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.77",
+            "away": "2.1"
+          },
+          {
+            "provider": "BetMGM",
+            "details": "—",
+            "total": "—",
+            "home": "1.74",
+            "away": "2.15"
+          },
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.72",
+            "away": "2.14"
+          },
+          {
+            "provider": "BetUS",
+            "details": "—",
+            "total": "—",
+            "home": "1.74",
+            "away": "2.15"
+          }
+        ]
+      },
+      {
+        "eventId": "id1100013273719866",
+        "date": "2026-12-13T02:00:00.000Z",
+        "home": "Phoenix Suns",
+        "away": "Minnesota Timberwolves",
+        "participant1Id": 3416,
+        "participant2Id": 3426,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "2.03",
+            "away": "1.81"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "2.0",
+            "away": "1.85"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "2.05",
+            "away": "1.8"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "2.06",
+            "away": "1.78"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "2.05",
+            "away": "1.8"
+          },
+          {
+            "provider": "BetOnline.ag",
+            "details": "—",
+            "total": "—",
+            "home": "2.08",
+            "away": "1.78"
+          },
+          {
+            "provider": "LowVig.ag",
+            "details": "—",
+            "total": "—",
+            "home": "2.1",
+            "away": "1.79"
+          },
+          {
+            "provider": "BetMGM",
+            "details": "—",
+            "total": "—",
+            "home": "2.05",
+            "away": "1.8"
+          },
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "2.05",
+            "away": "1.78"
+          },
+          {
+            "provider": "BetUS",
+            "details": "—",
+            "total": "—",
+            "home": "2.1",
+            "away": "1.77"
+          }
+        ]
+      },
+      {
+        "eventId": "id1100013273719868",
+        "date": "2026-12-13T02:30:00.000Z",
+        "home": "Utah Jazz",
+        "away": "Denver Nuggets",
+        "participant1Id": 3434,
+        "participant2Id": 3417,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "2.85",
+            "away": "1.43"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "2.84",
+            "away": "1.45"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "2.9",
+            "away": "1.44"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "2.88",
+            "away": "1.43"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "2.9",
+            "away": "1.43"
+          },
+          {
+            "provider": "LowVig.ag",
+            "details": "—",
+            "total": "—",
+            "home": "2.98",
+            "away": "1.43"
+          },
+          {
+            "provider": "BetOnline.ag",
+            "details": "—",
+            "total": "—",
+            "home": "2.95",
+            "away": "1.43"
+          },
+          {
+            "provider": "BetMGM",
+            "details": "—",
+            "total": "—",
+            "home": "2.88",
+            "away": "1.44"
+          },
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "2.86",
+            "away": "1.43"
+          },
+          {
+            "provider": "BetUS",
+            "details": "—",
+            "total": "—",
+            "home": "3.0",
+            "away": "1.43"
+          }
+        ]
+      },
+      {
+        "eventId": "id1100013273719870",
+        "date": "2026-12-13T03:00:00.000Z",
+        "home": "Portland Trail Blazers",
+        "away": "Atlanta Hawks",
+        "participant1Id": 3414,
+        "participant2Id": 3423,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.82",
+            "away": "2.01"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "1.85",
+            "away": "2.0"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.85",
+            "away": "1.99"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.8",
+            "away": "2.05"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.78",
+            "away": "2.06"
+          },
+          {
+            "provider": "BetOnline.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.85",
+            "away": "1.98"
+          },
+          {
+            "provider": "LowVig.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.86",
+            "away": "2.0"
+          },
+          {
+            "provider": "BetMGM",
+            "details": "—",
+            "total": "—",
+            "home": "1.83",
+            "away": "2.0"
+          },
+          {
+            "provider": "BetUS",
+            "details": "—",
+            "total": "—",
+            "home": "1.83",
+            "away": "2.0"
+          },
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.81",
+            "away": "2.0"
+          }
+        ]
+      }
+    ],
+    "epl": [
       {
         "eventId": "6f104e29ae14ebba34d3b1059afbb51b",
         "date": "2026-12-12T17:30:00Z",
@@ -1270,73 +1520,41 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.61",
-            "away": "4.7",
-            "draw": "4.4"
+            "home": "1.16",
+            "away": "12.25",
+            "draw": "5.5"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "1.64",
-            "away": "4.7",
-            "draw": "4.4"
+            "home": "2.0",
+            "away": "7.0",
+            "draw": "2.37"
           },
           {
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.61",
-            "away": "4.9",
-            "draw": "4.5"
+            "home": "1.15",
+            "away": "23.0",
+            "draw": "6.0"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.62",
-            "away": "4.8",
-            "draw": "4.4"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "1.6",
-            "away": "5.1",
-            "draw": "4.4"
+            "home": "1.18",
+            "away": "29.0",
+            "draw": "5.5"
           },
           {
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "1.61",
-            "away": "4.2",
-            "draw": "4.6"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.65",
-            "away": "4.85",
-            "draw": "4.52"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.65",
-            "away": "4.85",
-            "draw": "4.52"
-          },
-          {
-            "provider": "BetUS",
-            "details": "—",
-            "total": "—",
-            "home": "1.57",
-            "away": "5.0",
-            "draw": "4.64"
+            "home": "1.16",
+            "away": "26.0",
+            "draw": "5.75"
           }
         ]
       },
@@ -1355,8 +1573,8 @@
             "details": "—",
             "total": "—",
             "home": "1.61",
-            "away": "5.75",
-            "draw": "3.9"
+            "away": "5.25",
+            "draw": "3.8"
           }
         ]
       },
@@ -1374,9 +1592,9 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "1.72",
+            "home": "1.7",
             "away": "4.75",
-            "draw": "3.8"
+            "draw": "3.9"
           }
         ]
       },
@@ -1394,7 +1612,7 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "3.8",
+            "home": "3.9",
             "away": "2.15",
             "draw": "3.1"
           }
@@ -1414,9 +1632,9 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.58",
-            "away": "5.1",
-            "draw": "3.95"
+            "home": "1.61",
+            "away": "5.2",
+            "draw": "4.0"
           },
           {
             "provider": "Bovada",
@@ -1431,7 +1649,7 @@
             "details": "—",
             "total": "—",
             "home": "1.61",
-            "away": "5.7",
+            "away": "5.6",
             "draw": "4.0"
           },
           {
@@ -1447,8 +1665,8 @@
             "details": "—",
             "total": "—",
             "home": "1.6",
-            "away": "5.4",
-            "draw": "4.2"
+            "away": "5.6",
+            "draw": "4.0"
           },
           {
             "provider": "BetMGM",
@@ -1498,17 +1716,17 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.68",
+            "home": "1.72",
             "away": "4.5",
-            "draw": "3.8"
+            "draw": "3.9"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "1.74",
+            "home": "1.72",
             "away": "4.6",
-            "draw": "3.95"
+            "draw": "4.0"
           },
           {
             "provider": "FanDuel",
@@ -1530,9 +1748,9 @@
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.72",
-            "away": "4.6",
-            "draw": "3.95"
+            "home": "1.68",
+            "away": "4.8",
+            "draw": "4.0"
           },
           {
             "provider": "BetMGM",
@@ -1546,17 +1764,17 @@
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "1.7",
+            "home": "1.72",
             "away": "4.9",
-            "draw": "4.12"
+            "draw": "3.98"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "1.7",
+            "home": "1.72",
             "away": "4.9",
-            "draw": "4.12"
+            "draw": "3.98"
           },
           {
             "provider": "BetUS",
@@ -1582,17 +1800,17 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "3.6",
-            "away": "2.11",
-            "draw": "3.04"
+            "home": "3.7",
+            "away": "2.15",
+            "draw": "3.08"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "3.8",
+            "home": "3.75",
             "away": "2.15",
-            "draw": "3.15"
+            "draw": "3.1"
           },
           {
             "provider": "DraftKings",
@@ -1622,25 +1840,25 @@
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "3.8",
-            "away": "2.18",
-            "draw": "3.2"
+            "home": "3.9",
+            "away": "2.13",
+            "draw": "3.23"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "3.8",
-            "away": "2.18",
-            "draw": "3.2"
+            "home": "3.9",
+            "away": "2.13",
+            "draw": "3.23"
           },
           {
             "provider": "BetUS",
             "details": "—",
             "total": "—",
-            "home": "3.86",
+            "home": "3.87",
             "away": "2.18",
-            "draw": "3.19"
+            "draw": "3.18"
           }
         ]
       },
@@ -1666,17 +1884,17 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "3.48",
-            "away": "1.96",
-            "draw": "3.55"
+            "home": "3.5",
+            "away": "2.0",
+            "draw": "3.6"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "3.7",
+            "home": "3.65",
             "away": "2.0",
-            "draw": "3.6"
+            "draw": "3.55"
           },
           {
             "provider": "FanDuel",
@@ -1698,9 +1916,9 @@
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "3.6",
-            "away": "2.0",
-            "draw": "3.7"
+            "home": "3.75",
+            "away": "1.97",
+            "draw": "3.55"
           },
           {
             "provider": "BetMGM",
@@ -1714,17 +1932,17 @@
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "4.02",
-            "away": "1.99",
-            "draw": "3.52"
+            "home": "3.95",
+            "away": "2.0",
+            "draw": "3.55"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "4.02",
-            "away": "1.99",
-            "draw": "3.52"
+            "home": "3.95",
+            "away": "2.0",
+            "draw": "3.55"
           },
           {
             "provider": "BetUS",
@@ -1750,16 +1968,16 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "3.1",
-            "away": "2.15",
+            "home": "3.2",
+            "away": "2.1",
             "draw": "3.8"
           },
           {
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "2.97",
-            "away": "2.13",
+            "home": "2.99",
+            "away": "2.11",
             "draw": "3.65"
           },
           {
@@ -1806,17 +2024,17 @@
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "3.11",
+            "home": "3.15",
             "away": "2.19",
-            "draw": "3.91"
+            "draw": "3.83"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "3.11",
+            "home": "3.15",
             "away": "2.19",
-            "draw": "3.91"
+            "draw": "3.83"
           },
           {
             "provider": "BetUS",
@@ -1850,9 +2068,9 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "4.3",
-            "away": "1.78",
-            "draw": "3.55"
+            "home": "4.2",
+            "away": "1.79",
+            "draw": "3.5"
           },
           {
             "provider": "Bovada",
@@ -1860,15 +2078,15 @@
             "total": "—",
             "home": "4.4",
             "away": "1.82",
-            "draw": "3.7"
+            "draw": "3.65"
           },
           {
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "4.5",
-            "away": "1.71",
-            "draw": "3.7"
+            "home": "4.4",
+            "away": "1.77",
+            "draw": "3.6"
           },
           {
             "provider": "DraftKings",
@@ -1882,17 +2100,17 @@
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "4.7",
-            "away": "1.73",
-            "draw": "3.85"
+            "home": "4.5",
+            "away": "1.78",
+            "draw": "3.75"
           },
           {
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "4.5",
-            "away": "1.74",
-            "draw": "3.8"
+            "home": "4.33",
+            "away": "1.8",
+            "draw": "3.75"
           },
           {
             "provider": "BetUS",
@@ -1907,16 +2125,16 @@
             "details": "—",
             "total": "—",
             "home": "4.55",
-            "away": "1.83",
-            "draw": "3.75"
+            "away": "1.81",
+            "draw": "3.8"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
             "home": "4.55",
-            "away": "1.83",
-            "draw": "3.75"
+            "away": "1.81",
+            "draw": "3.8"
           }
         ]
       },
@@ -1954,25 +2172,33 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.81",
-            "away": "3.7",
-            "draw": "3.85"
+            "home": "1.85",
+            "away": "3.6",
+            "draw": "3.8"
           },
           {
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.71",
-            "away": "4.0",
-            "draw": "4.1"
+            "home": "1.8",
+            "away": "3.7",
+            "draw": "4.0"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.91",
+            "away": "3.7",
+            "draw": "3.95"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.8",
-            "away": "3.85",
-            "draw": "4.1"
+            "home": "1.87",
+            "away": "3.65",
+            "draw": "3.95"
           },
           {
             "provider": "BetRivers",
@@ -2001,6 +2227,86 @@
             "home": "1.45",
             "away": "6.25",
             "draw": "4.33"
+          }
+        ]
+      },
+      {
+        "eventId": "id1000001772221506",
+        "date": "2026-12-19T15:00:00.000Z",
+        "home": "Leeds United",
+        "away": "Fulham FC",
+        "participant1Id": 34,
+        "participant2Id": 43,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.83",
+            "away": "3.9",
+            "draw": "3.4"
+          }
+        ]
+      },
+      {
+        "eventId": "id1000001772221510",
+        "date": "2026-12-19T15:00:00.000Z",
+        "home": "Manchester City",
+        "away": "Hull City",
+        "participant1Id": 17,
+        "participant2Id": 96,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.16",
+            "away": "13.0",
+            "draw": "6.5"
+          },
+          {
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "1.17",
+            "away": "11.0",
+            "draw": "7.5"
+          },
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.18",
+            "away": "11.5",
+            "draw": "6.9"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.2",
+            "away": "12.0",
+            "draw": "7.5"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.18",
+            "away": "12.0",
+            "draw": "7.5"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.21",
+            "away": "13.0",
+            "draw": "7.5"
           }
         ]
       },
@@ -2050,590 +2356,153 @@
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.43",
-            "away": "6.75",
-            "draw": "4.8"
-          }
-        ]
-      }
-    ],
-    "nba": [
-      {
-        "eventId": "id1100013273719856",
-        "date": "2026-12-12T22:00:00.000Z",
-        "home": "Memphis Grizzlies",
-        "away": "Milwaukee Bucks",
-        "participant1Id": 3415,
-        "participant2Id": 3410,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "1.25",
-            "away": "4.2"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "1.26",
-            "away": "4.1"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.27",
-            "away": "3.99"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.27",
-            "away": "4.04"
-          },
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "1.26",
-            "away": "4.06"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "1.29",
-            "away": "3.7"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "1.26",
-            "away": "3.95"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "1.25",
-            "away": "4.1"
-          },
-          {
-            "provider": "MyBookie.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.26",
-            "away": "3.9"
+            "home": "1.42",
+            "away": "7.0",
+            "draw": "4.9"
           }
         ]
       },
       {
-        "eventId": "id1100013273719858",
-        "date": "2026-12-13T00:00:00.000Z",
-        "home": "Washington Wizards",
-        "away": "Charlotte Hornets",
-        "participant1Id": 3431,
-        "participant2Id": 3430,
+        "eventId": "66284619d2539becc21eabc92bcfdc67",
+        "date": "2026-12-19T15:00:00Z",
+        "home": "Leeds United",
+        "away": "Fulham",
+        "participant1Id": null,
+        "participant2Id": null,
         "homeLogo": "",
         "awayLogo": "",
         "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "1.91",
-            "away": "1.9"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "1.94",
-            "away": "1.91"
-          },
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "1.92",
-            "away": "1.92"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "1.88",
-            "away": "1.93"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "1.91",
-            "away": "1.91"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "1.85",
-            "away": "1.98"
-          },
           {
             "provider": "MyBookie.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.9",
-            "away": "1.91"
-          }
-        ]
-      },
-      {
-        "eventId": "id1100013273719860",
-        "date": "2026-12-13T00:30:00.000Z",
-        "home": "Philadelphia 76ers",
-        "away": "Orlando Magic",
-        "participant1Id": 3420,
-        "participant2Id": 3437,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "1.65",
-            "away": "2.27"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "1.68",
-            "away": "2.24"
-          },
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "1.67",
-            "away": "2.26"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "1.64",
-            "away": "2.3"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "1.67",
-            "away": "2.3"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.67",
-            "away": "2.3"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.67",
-            "away": "2.32"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "1.67",
-            "away": "2.25"
-          },
-          {
-            "provider": "MyBookie.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.63",
-            "away": "2.29"
-          }
-        ]
-      },
-      {
-        "eventId": "id1100013273719862",
-        "date": "2026-12-13T01:00:00.000Z",
-        "home": "Cleveland Cavaliers",
-        "away": "Golden State Warriors",
-        "participant1Id": 3432,
-        "participant2Id": 3428,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "1.68",
-            "away": "2.23"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "1.75",
-            "away": "2.14"
-          },
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "1.68",
-            "away": "2.24"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "1.66",
-            "away": "2.23"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "1.69",
-            "away": "2.25"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "1.69",
-            "away": "2.2"
-          },
-          {
-            "provider": "MyBookie.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.66",
-            "away": "2.23"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.69",
-            "away": "2.25"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.69",
-            "away": "2.27"
-          }
-        ]
-      },
-      {
-        "eventId": "id1100013273719864",
-        "date": "2026-12-13T01:30:00.000Z",
-        "home": "Miami Heat",
-        "away": "New York Knicks",
-        "participant1Id": 3435,
-        "participant2Id": 3421,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "1.71",
-            "away": "2.19"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "1.75",
-            "away": "2.14"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.72",
-            "away": "2.22"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.71",
-            "away": "2.2"
-          },
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "1.74",
-            "away": "2.15"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "1.72",
-            "away": "2.15"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "1.71",
-            "away": "2.2"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "1.74",
-            "away": "2.15"
-          },
-          {
-            "provider": "MyBookie.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.72",
-            "away": "2.13"
-          }
-        ]
-      },
-      {
-        "eventId": "id1100013273719866",
-        "date": "2026-12-13T02:00:00.000Z",
-        "home": "Phoenix Suns",
-        "away": "Minnesota Timberwolves",
-        "participant1Id": 3416,
-        "participant2Id": 3426,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "2.19",
-            "away": "1.71"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "2.26",
-            "away": "1.68"
-          },
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "2.18",
-            "away": "1.71"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "2.17",
-            "away": "1.7"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "2.2",
-            "away": "1.71"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "2.2",
-            "away": "1.71"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "2.22",
-            "away": "1.72"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "2.2",
-            "away": "1.69"
-          },
-          {
-            "provider": "MyBookie.ag",
-            "details": "—",
-            "total": "—",
-            "home": "2.19",
-            "away": "1.68"
-          }
-        ]
-      },
-      {
-        "eventId": "id1100013273719868",
-        "date": "2026-12-13T02:30:00.000Z",
-        "home": "Utah Jazz",
-        "away": "Denver Nuggets",
-        "participant1Id": 3434,
-        "participant2Id": 3417,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "2.8",
-            "away": "1.45"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "2.84",
-            "away": "1.45"
-          },
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "2.76",
-            "away": "1.47"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "2.85",
-            "away": "1.42"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "2.85",
-            "away": "1.44"
-          },
-          {
-            "provider": "LowVig.ag",
-            "details": "—",
-            "total": "—",
-            "home": "2.91",
-            "away": "1.45"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "2.89",
-            "away": "1.44"
-          },
-          {
-            "provider": "BetMGM",
-            "details": "—",
-            "total": "—",
-            "home": "2.8",
-            "away": "1.45"
-          },
-          {
-            "provider": "MyBookie.ag",
-            "details": "—",
-            "total": "—",
-            "home": "2.78",
-            "away": "1.45"
-          }
-        ]
-      },
-      {
-        "eventId": "id1100013273719870",
-        "date": "2026-12-13T03:00:00.000Z",
-        "home": "Portland Trail Blazers",
-        "away": "Atlanta Hawks",
-        "participant1Id": 3414,
-        "participant2Id": 3423,
-        "homeLogo": "",
-        "awayLogo": "",
-        "oddsList": [
-          {
-            "provider": "Bet365",
-            "details": "—",
-            "total": "—",
-            "home": "1.78",
-            "away": "2.07"
-          },
-          {
-            "provider": "FanDuel",
-            "details": "—",
-            "total": "—",
-            "home": "1.76",
-            "away": "2.12"
-          },
-          {
-            "provider": "DraftKings",
-            "details": "—",
-            "total": "—",
-            "home": "1.78",
-            "away": "2.08"
-          },
-          {
-            "provider": "Bovada",
-            "details": "—",
-            "total": "—",
-            "home": "1.8",
-            "away": "2.05"
-          },
-          {
-            "provider": "BetRivers",
-            "details": "—",
-            "total": "—",
-            "home": "1.77",
-            "away": "2.05"
-          },
-          {
-            "provider": "BetOnline.ag",
-            "details": "—",
-            "total": "—",
-            "home": "1.8",
-            "away": "2.05"
-          },
-          {
-            "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
             "home": "1.81",
-            "away": "2.07"
+            "away": "4.1",
+            "draw": "3.48"
           },
           {
-            "provider": "BetMGM",
+            "provider": "FanDuel",
+            "details": "—",
+            "total": "—",
+            "home": "1.71",
+            "away": "4.6",
+            "draw": "3.7"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.83",
+            "away": "4.3",
+            "draw": "3.7"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.8",
+            "away": "4.2",
+            "draw": "3.7"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.87",
+            "away": "4.1",
+            "draw": "3.7"
+          }
+        ]
+      },
+      {
+        "eventId": "id1000001772221508",
+        "date": "2026-12-19T17:30:00.000Z",
+        "home": "Liverpool FC",
+        "away": "Tottenham Hotspur",
+        "participant1Id": 44,
+        "participant2Id": 33,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.75",
+            "away": "4.1",
+            "draw": "3.75"
+          }
+        ]
+      },
+      {
+        "eventId": "6a21bda9a4928a268d1cf1c325cc4c2e",
+        "date": "2026-12-19T17:30:00Z",
+        "home": "Liverpool",
+        "away": "Tottenham Hotspur",
+        "participant1Id": null,
+        "participant2Id": null,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "MyBookie.ag",
+            "details": "—",
+            "total": "—",
+            "home": "1.76",
+            "away": "4.0",
+            "draw": "3.8"
+          },
+          {
+            "provider": "Bovada",
+            "details": "—",
+            "total": "—",
+            "home": "1.83",
+            "away": "3.95",
+            "draw": "4.0"
+          },
+          {
+            "provider": "FanDuel",
             "details": "—",
             "total": "—",
             "home": "1.77",
-            "away": "2.05"
+            "away": "3.9",
+            "draw": "4.0"
+          },
+          {
+            "provider": "DraftKings",
+            "details": "—",
+            "total": "—",
+            "home": "1.8",
+            "away": "3.9",
+            "draw": "4.0"
+          },
+          {
+            "provider": "BetRivers",
+            "details": "—",
+            "total": "—",
+            "home": "1.79",
+            "away": "4.0",
+            "draw": "4.1"
+          }
+        ]
+      },
+      {
+        "eventId": "id1000001772221502",
+        "date": "2026-12-20T14:00:00.000Z",
+        "home": "Brighton & Hove Albion",
+        "away": "Ipswich Town",
+        "participant1Id": 30,
+        "participant2Id": 32,
+        "homeLogo": "",
+        "awayLogo": "",
+        "oddsList": [
+          {
+            "provider": "Bet365",
+            "details": "—",
+            "total": "—",
+            "home": "1.38",
+            "away": "7.0",
+            "draw": "4.75"
           }
         ]
       }
@@ -2674,29 +2543,29 @@
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.77",
-            "away": "2.1"
+            "home": "1.75",
+            "away": "2.14"
           },
           {
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "1.71",
-            "away": "2.2"
+            "home": "1.74",
+            "away": "2.16"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "1.71",
-            "away": "2.2"
+            "home": "1.74",
+            "away": "2.16"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.74",
-            "away": "2.1"
+            "home": "1.71",
+            "away": "2.14"
           },
           {
             "provider": "BetMGM",
@@ -2716,8 +2585,8 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.71",
-            "away": "2.14"
+            "home": "1.72",
+            "away": "2.13"
           }
         ]
       },
@@ -2736,48 +2605,48 @@
             "details": "—",
             "total": "—",
             "home": "1.4",
-            "away": "3.05"
+            "away": "3.0"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.4",
+            "home": "1.41",
             "away": "3.04"
           },
           {
             "provider": "BetUS",
             "details": "—",
             "total": "—",
-            "home": "1.4",
-            "away": "3.1"
+            "home": "1.39",
+            "away": "3.15"
           },
           {
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.4",
-            "away": "3.05"
+            "home": "1.41",
+            "away": "3.0"
           },
           {
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "1.4",
-            "away": "3.07"
+            "home": "1.39",
+            "away": "3.11"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "1.4",
-            "away": "3.07"
+            "home": "1.39",
+            "away": "3.11"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.4",
+            "home": "1.41",
             "away": "2.95"
           },
           {
@@ -2791,8 +2660,8 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.41",
-            "away": "2.92"
+            "home": "1.4",
+            "away": "2.98"
           },
           {
             "provider": "Bovada",
@@ -2838,29 +2707,29 @@
             "provider": "BetUS",
             "details": "—",
             "total": "—",
-            "home": "1.61",
-            "away": "2.42"
+            "home": "1.6",
+            "away": "2.44"
           },
           {
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "1.61",
-            "away": "2.45"
+            "home": "1.6",
+            "away": "2.47"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "1.61",
-            "away": "2.45"
+            "home": "1.6",
+            "away": "2.47"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.57",
-            "away": "2.38"
+            "home": "1.56",
+            "away": "2.43"
           },
           {
             "provider": "BetMGM",
@@ -2873,8 +2742,8 @@
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "1.59",
-            "away": "2.45"
+            "home": "1.61",
+            "away": "2.4"
           },
           {
             "provider": "MyBookie.ag",
@@ -2899,15 +2768,15 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "1.19",
-            "away": "4.9"
+            "home": "1.18",
+            "away": "5.0"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.16",
-            "away": "5.56"
+            "home": "1.17",
+            "away": "5.45"
           },
           {
             "provider": "FanDuel",
@@ -2920,29 +2789,29 @@
             "provider": "BetUS",
             "details": "—",
             "total": "—",
-            "home": "1.21",
-            "away": "4.8"
+            "home": "1.2",
+            "away": "4.9"
           },
           {
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "1.21",
-            "away": "4.74"
+            "home": "1.2",
+            "away": "4.83"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "1.21",
-            "away": "4.74"
+            "home": "1.2",
+            "away": "4.83"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
             "home": "1.19",
-            "away": "4.75"
+            "away": "4.7"
           },
           {
             "provider": "BetMGM",
@@ -2962,7 +2831,7 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.19",
+            "home": "1.18",
             "away": "4.89"
           }
         ]
@@ -2981,15 +2850,15 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "10.75",
-            "away": "1.055"
+            "home": "12.0",
+            "away": "1.045"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "9.8",
-            "away": "1.06"
+            "home": "9.6",
+            "away": "1.07"
           },
           {
             "provider": "FanDuel",
@@ -3009,14 +2878,14 @@
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "10.28",
+            "home": "10.45",
             "away": "1.06"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "10.28",
+            "home": "10.45",
             "away": "1.06"
           },
           {
@@ -3044,7 +2913,7 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "9.31",
+            "home": "9.11",
             "away": "1.06"
           }
         ]
@@ -3063,8 +2932,8 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "2.34",
-            "away": "1.62"
+            "home": "2.37",
+            "away": "1.61"
           },
           {
             "provider": "DraftKings",
@@ -3077,43 +2946,43 @@
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "2.32",
-            "away": "1.64"
+            "home": "2.34",
+            "away": "1.63"
           },
           {
             "provider": "BetUS",
             "details": "—",
             "total": "—",
-            "home": "2.33",
-            "away": "1.65"
+            "home": "2.28",
+            "away": "1.68"
           },
           {
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "2.36",
-            "away": "1.64"
+            "home": "2.42",
+            "away": "1.62"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "2.36",
-            "away": "1.64"
+            "home": "2.42",
+            "away": "1.62"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "2.28",
-            "away": "1.64"
+            "home": "2.2",
+            "away": "1.68"
           },
           {
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "2.3",
-            "away": "1.65"
+            "home": "2.35",
+            "away": "1.62"
           },
           {
             "provider": "Bovada",
@@ -3126,8 +2995,8 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "2.31",
-            "away": "1.62"
+            "home": "2.32",
+            "away": "1.61"
           }
         ]
       },
@@ -3145,8 +3014,8 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "1.64",
-            "away": "2.3"
+            "home": "1.65",
+            "away": "2.28"
           },
           {
             "provider": "DraftKings",
@@ -3166,8 +3035,8 @@
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.65",
-            "away": "2.3"
+            "home": "1.68",
+            "away": "2.24"
           },
           {
             "provider": "BetOnline.ag",
@@ -3188,7 +3057,7 @@
             "details": "—",
             "total": "—",
             "home": "1.65",
-            "away": "2.25"
+            "away": "2.23"
           },
           {
             "provider": "BetMGM",
@@ -3201,8 +3070,8 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.67",
-            "away": "2.22"
+            "home": "1.65",
+            "away": "2.24"
           },
           {
             "provider": "Bovada",
@@ -3234,8 +3103,8 @@
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "2.35",
-            "away": "1.62"
+            "home": "2.34",
+            "away": "1.63"
           },
           {
             "provider": "FanDuel",
@@ -3269,8 +3138,8 @@
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "2.33",
-            "away": "1.61"
+            "home": "2.4",
+            "away": "1.56"
           },
           {
             "provider": "BetMGM",
@@ -3309,21 +3178,21 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "2.22",
-            "away": "1.69"
+            "home": "2.18",
+            "away": "1.72"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "2.22",
-            "away": "1.69"
+            "home": "2.2",
+            "away": "1.7"
           },
           {
             "provider": "BetUS",
             "details": "—",
             "total": "—",
-            "home": "2.28",
+            "home": "2.26",
             "away": "1.68"
           },
           {
@@ -3337,14 +3206,14 @@
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "2.28",
+            "home": "2.26",
             "away": "1.68"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "2.28",
+            "home": "2.26",
             "away": "1.68"
           },
           {
@@ -3372,8 +3241,8 @@
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "2.2",
-            "away": "1.71"
+            "home": "2.12",
+            "away": "1.76"
           }
         ]
       },
@@ -3398,8 +3267,8 @@
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.59",
-            "away": "2.43"
+            "home": "1.58",
+            "away": "2.46"
           },
           {
             "provider": "BetUS",
@@ -3419,15 +3288,15 @@
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "1.61",
-            "away": "2.45"
+            "home": "1.6",
+            "away": "2.47"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "1.61",
-            "away": "2.45"
+            "home": "1.6",
+            "away": "2.47"
           },
           {
             "provider": "BetRivers",
@@ -3440,8 +3309,8 @@
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "1.61",
-            "away": "2.38"
+            "home": "1.57",
+            "away": "2.4"
           },
           {
             "provider": "Bovada",
@@ -3454,8 +3323,8 @@
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.6",
-            "away": "2.36"
+            "home": "1.59",
+            "away": "2.38"
           }
         ]
       },
@@ -3473,57 +3342,57 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "1.22",
-            "away": "4.5"
+            "home": "1.21",
+            "away": "4.55"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
             "home": "1.21",
-            "away": "4.64"
+            "away": "4.66"
           },
           {
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
             "home": "1.2",
-            "away": "4.8"
+            "away": "4.85"
           },
           {
             "provider": "BetUS",
             "details": "—",
             "total": "—",
             "home": "1.22",
-            "away": "4.5"
+            "away": "4.55"
           },
           {
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
             "home": "1.22",
-            "away": "4.47"
+            "away": "4.5"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
             "home": "1.22",
-            "away": "4.47"
+            "away": "4.5"
           },
           {
             "provider": "BetRivers",
             "details": "—",
             "total": "—",
-            "home": "1.21",
-            "away": "4.5"
+            "home": "1.22",
+            "away": "4.3"
           },
           {
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "1.21",
-            "away": "4.75"
+            "home": "1.22",
+            "away": "4.6"
           },
           {
             "provider": "MyBookie.ag",
@@ -3555,43 +3424,43 @@
             "provider": "Bet365",
             "details": "—",
             "total": "—",
-            "home": "1.38",
-            "away": "3.1"
+            "home": "1.4",
+            "away": "3.05"
           },
           {
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.38",
-            "away": "3.18"
+            "home": "1.4",
+            "away": "3.07"
           },
           {
             "provider": "FanDuel",
             "details": "—",
             "total": "—",
-            "home": "1.37",
-            "away": "3.2"
+            "home": "1.41",
+            "away": "3.0"
           },
           {
             "provider": "BetUS",
             "details": "—",
             "total": "—",
-            "home": "1.4",
-            "away": "3.1"
+            "home": "1.41",
+            "away": "3.05"
           },
           {
             "provider": "LowVig.ag",
             "details": "—",
             "total": "—",
-            "home": "1.4",
-            "away": "3.07"
+            "home": "1.41",
+            "away": "3.03"
           },
           {
             "provider": "BetOnline.ag",
             "details": "—",
             "total": "—",
-            "home": "1.4",
-            "away": "3.07"
+            "home": "1.41",
+            "away": "3.03"
           },
           {
             "provider": "BetRivers",
@@ -3604,22 +3473,22 @@
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "1.36",
-            "away": "3.25"
+            "home": "1.4",
+            "away": "3.1"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "1.41",
-            "away": "3.05"
+            "home": "1.42",
+            "away": "3.0"
           },
           {
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.38",
-            "away": "3.04"
+            "home": "1.41",
+            "away": "2.97"
           }
         ]
       },
@@ -3712,8 +3581,8 @@
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "1.34",
-            "away": "3.4"
+            "home": "1.33",
+            "away": "3.44"
           },
           {
             "provider": "BetUS",
@@ -3754,22 +3623,22 @@
             "provider": "BetMGM",
             "details": "—",
             "total": "—",
-            "home": "1.34",
-            "away": "3.4"
+            "home": "1.33",
+            "away": "3.5"
           },
           {
             "provider": "Bovada",
             "details": "—",
             "total": "—",
-            "home": "1.32",
-            "away": "3.55"
+            "home": "1.33",
+            "away": "3.5"
           },
           {
             "provider": "MyBookie.ag",
             "details": "—",
             "total": "—",
-            "home": "1.31",
-            "away": "3.44"
+            "home": "1.32",
+            "away": "3.42"
           }
         ]
       },
@@ -3827,8 +3696,8 @@
             "provider": "DraftKings",
             "details": "—",
             "total": "—",
-            "home": "4.61",
-            "away": "1.21"
+            "home": "4.38",
+            "away": "1.23"
           },
           {
             "provider": "FanDuel",
