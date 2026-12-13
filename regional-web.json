@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:25:09+08:00",
+  "updated_at": "2026-12-13T21:44:34+08:00",
   "refresh_minutes": 15,
   "leagues": {
     "pba": {
@@ -299,7 +299,7 @@
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-13T08:24:26+08:00"
+          "lastSlowCheckAt": "2026-12-13T21:43:50+08:00"
         },
         "failClosed": true
       }
@@ -1072,13 +1072,13 @@
       "standings": [
         {
           "team": "UP Fighting Maroons",
-          "wins": 11,
+          "wins": 12,
           "losses": 4
         },
         {
           "team": "FEU Tamaraws",
           "wins": 11,
-          "losses": 5
+          "losses": 6
         },
         {
           "team": "De La Salle Green Archers",
@@ -1113,9 +1113,9 @@
       ],
       "games": [
         {
-          "eventId": "web-uaap-scheduled-7",
-          "date": "2026-12-13T18:00:00+08:00",
-          "displayTime": "Dec 13 · 6:00 PM",
+          "eventId": "web-uaap-scheduled-8",
+          "date": "2026-12-16T18:00:00+08:00",
+          "displayTime": "Dec 16 · 6:00 PM",
           "away": "FEU Tamaraws",
           "home": "UP Fighting Maroons",
           "awayScore": "—",
@@ -1124,6 +1124,19 @@
           "state": "scheduled",
           "sourceName": "SkedCheck",
           "sourceUrl": "https://skedcheck.com/uaap-mens-basketball-schedule-scores/"
+        },
+        {
+          "eventId": "uaap-live-63",
+          "date": "2026-12-13T18:00:00+08:00",
+          "displayTime": "Dec 13 · Final",
+          "away": "UP Fighting Maroons",
+          "home": "FEU Tamaraws",
+          "awayScore": "89",
+          "homeScore": "85",
+          "status": "Final",
+          "state": "final",
+          "sourceName": "UAAP Live Stats",
+          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=63"
         },
         {
           "eventId": "uaap-live-62",
@@ -1267,19 +1280,6 @@
           "state": "final",
           "sourceName": "UAAP Live Stats",
           "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=51"
-        },
-        {
-          "eventId": "uaap-live-50",
-          "date": "2026-11-15T14:30:00+08:00",
-          "displayTime": "Nov 15 · Final",
-          "away": "Adamson Soaring Falcons",
-          "home": "De La Salle Green Archers",
-          "awayScore": "69",
-          "homeScore": "84",
-          "status": "Final",
-          "state": "final",
-          "sourceName": "UAAP Live Stats",
-          "sourceUrl": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=50"
         }
       ],
       "automation": {
@@ -1294,13 +1294,13 @@
           "gameDay": true,
           "todayGameCount": 1,
           "todayGames": [
-            "web-uaap-scheduled-7"
+            "uaap-live-63"
           ],
-          "nextGameAt": "2026-12-13T18:00:00+08:00",
+          "nextGameAt": "2026-12-16T18:00:00+08:00",
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-13T08:24:54+08:00"
+          "lastSlowCheckAt": "2026-12-13T21:44:18+08:00"
         },
         "failClosed": true
       }
@@ -1324,7 +1324,7 @@
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-13T08:24:26+08:00"
+        "lastSlowCheckAt": "2026-12-13T21:43:50+08:00"
       },
       "failClosed": true
     },
@@ -1340,13 +1340,13 @@
         "gameDay": true,
         "todayGameCount": 1,
         "todayGames": [
-          "web-uaap-scheduled-7"
+          "uaap-live-63"
         ],
-        "nextGameAt": "2026-12-13T18:00:00+08:00",
+        "nextGameAt": "2026-12-16T18:00:00+08:00",
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-13T08:24:54+08:00"
+        "lastSlowCheckAt": "2026-12-13T21:44:18+08:00"
       },
       "failClosed": true
     }
