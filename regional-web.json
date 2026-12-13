@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:21:58+08:00",
+  "updated_at": "2026-12-13T08:25:09+08:00",
   "refresh_minutes": 15,
   "leagues": {
     "pba": {
@@ -299,7 +299,7 @@
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-12T16:21:10+08:00"
+          "lastSlowCheckAt": "2026-12-13T08:24:26+08:00"
         },
         "failClosed": true
       }
@@ -1284,21 +1284,23 @@
       ],
       "automation": {
         "enabled": true,
-        "mode": "idle",
-        "dataRefreshMinutes": 180,
-        "livestreamRefreshMinutes": 0,
+        "mode": "game-day",
+        "dataRefreshMinutes": 15,
+        "livestreamRefreshMinutes": 5,
         "scheduleAware": {
           "enabled": true,
           "timezone": "Asia/Manila",
-          "mode": "idle",
-          "gameDay": false,
-          "todayGameCount": 0,
-          "todayGames": [],
+          "mode": "game-day",
+          "gameDay": true,
+          "todayGameCount": 1,
+          "todayGames": [
+            "web-uaap-scheduled-7"
+          ],
           "nextGameAt": "2026-12-13T18:00:00+08:00",
           "idleDiscoveryMinutes": 180,
           "gameDayDataRefreshMinutes": 15,
           "gameDayLivestreamRefreshMinutes": 5,
-          "lastSlowCheckAt": "2026-12-12T16:21:47+08:00"
+          "lastSlowCheckAt": "2026-12-13T08:24:54+08:00"
         },
         "failClosed": true
       }
@@ -1322,27 +1324,29 @@
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-12T16:21:10+08:00"
+        "lastSlowCheckAt": "2026-12-13T08:24:26+08:00"
       },
       "failClosed": true
     },
     "uaap": {
       "enabled": true,
-      "mode": "idle",
-      "dataRefreshMinutes": 180,
-      "livestreamRefreshMinutes": 0,
+      "mode": "game-day",
+      "dataRefreshMinutes": 15,
+      "livestreamRefreshMinutes": 5,
       "scheduleAware": {
         "enabled": true,
         "timezone": "Asia/Manila",
-        "mode": "idle",
-        "gameDay": false,
-        "todayGameCount": 0,
-        "todayGames": [],
+        "mode": "game-day",
+        "gameDay": true,
+        "todayGameCount": 1,
+        "todayGames": [
+          "web-uaap-scheduled-7"
+        ],
         "nextGameAt": "2026-12-13T18:00:00+08:00",
         "idleDiscoveryMinutes": 180,
         "gameDayDataRefreshMinutes": 15,
         "gameDayLivestreamRefreshMinutes": 5,
-        "lastSlowCheckAt": "2026-12-12T16:21:47+08:00"
+        "lastSlowCheckAt": "2026-12-13T08:24:54+08:00"
       },
       "failClosed": true
     }

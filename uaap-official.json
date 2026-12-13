@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:21:56+00:00",
+  "updatedAt": "2026-12-13T00:25:05+00:00",
   "season": "Season 89 Men's Basketball",
   "sources": {
     "stats": "https://uaap.org/stats/uaap-season-89-men-s-basketball",
@@ -149,39 +149,6 @@
       "title": "NU vs FEU | EXTENDED HIGHLIGHTS | UAAP SEASON 89 MEN’S BASKETBALL FINAL FOUR | DEC 6, 2026",
       "url": "https://www.youtube.com/watch?v=-NZW5ZjsY_Q",
       "thumbnail": "https://i.ytimg.com/vi/-NZW5ZjsY_Q/hqdefault.jpg",
-      "published": "",
-      "channel": "One Sports",
-      "sourceName": "One Sports",
-      "sourceChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-      "verificationStatus": "verified"
-    },
-    {
-      "id": "afq-twUU9_4",
-      "title": "UP vs DLSU | EXTENDED HIGHLIGHTS | UAAP SEASON 89 MEN’S BASKETBALL FINAL FOUR | DEC 6, 2026",
-      "url": "https://www.youtube.com/watch?v=afq-twUU9_4",
-      "thumbnail": "https://i.ytimg.com/vi/afq-twUU9_4/hqdefault.jpg",
-      "published": "",
-      "channel": "One Sports",
-      "sourceName": "One Sports",
-      "sourceChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-      "verificationStatus": "verified"
-    },
-    {
-      "id": "bLZST4rO4B8",
-      "title": "FEU vs NU | SMART PLAYS EXTENDED HIGHLIGHTS | UAAP SEASON 89 MEN’S BASKETBALL FINAL FOUR | DEC 6,",
-      "url": "https://www.youtube.com/watch?v=bLZST4rO4B8",
-      "thumbnail": "https://i.ytimg.com/vi/bLZST4rO4B8/hqdefault.jpg",
-      "published": "",
-      "channel": "One Sports",
-      "sourceName": "One Sports",
-      "sourceChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-      "verificationStatus": "verified"
-    },
-    {
-      "id": "FWukWXu4HdA",
-      "title": "Palacielo 21-POINT EFFORT 🐾 for NU vs FEU | UAAP SEASON 89 MEN'S BASKETBALL FINAL FOUR | HIGHLIGHTS",
-      "url": "https://www.youtube.com/watch?v=FWukWXu4HdA",
-      "thumbnail": "https://i.ytimg.com/vi/FWukWXu4HdA/hqdefault.jpg",
       "published": "",
       "channel": "One Sports",
       "sourceName": "One Sports",
@@ -804,24 +771,26 @@
       "url": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=1"
     }
   ],
-  "highlightsUpdatedAt": "2026-12-12T08:21:56+00:00",
+  "highlightsUpdatedAt": "2026-12-13T00:25:05+00:00",
   "automation": {
     "enabled": true,
-    "mode": "idle",
-    "dataRefreshMinutes": 180,
-    "livestreamRefreshMinutes": 0,
+    "mode": "game-day",
+    "dataRefreshMinutes": 15,
+    "livestreamRefreshMinutes": 5,
     "scheduleAware": {
       "enabled": true,
       "timezone": "Asia/Manila",
-      "mode": "idle",
-      "gameDay": false,
-      "todayGameCount": 0,
-      "todayGames": [],
+      "mode": "game-day",
+      "gameDay": true,
+      "todayGameCount": 1,
+      "todayGames": [
+        "web-uaap-scheduled-7"
+      ],
       "nextGameAt": "2026-12-13T18:00:00+08:00",
       "idleDiscoveryMinutes": 180,
       "gameDayDataRefreshMinutes": 15,
       "gameDayLivestreamRefreshMinutes": 5,
-      "lastSlowCheckAt": "2026-12-12T16:21:47+08:00"
+      "lastSlowCheckAt": "2026-12-13T08:24:54+08:00"
     },
     "failClosed": true
   }
