@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:44:30+00:00",
+  "updatedAt": "2026-12-14T04:38:41+00:00",
   "season": "Season 89 Men's Basketball",
   "sources": {
     "stats": "https://uaap.org/stats/uaap-season-89-men-s-basketball",
@@ -123,6 +123,28 @@
   "previousGamePhotos": [],
   "highlights": [
     {
+      "id": "2jDbhu7eC7I",
+      "title": "Dikachi Ududo THROWS IT DOWN 💥🔥 vs FEU in Q4 | MCDO HIGHLIGHTS | UAAP Season 89 Men's Basketball",
+      "url": "https://www.youtube.com/watch?v=2jDbhu7eC7I",
+      "thumbnail": "https://i.ytimg.com/vi/2jDbhu7eC7I/hqdefault.jpg",
+      "published": "",
+      "channel": "One Sports",
+      "sourceName": "One Sports",
+      "sourceChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "OMY42XlCOTA",
+      "title": "UP vs FEU | EXTENDED GAME HIGHLIGHTS | UAAP SEASON 89 MEN'S BASKETBALL",
+      "url": "https://www.youtube.com/watch?v=OMY42XlCOTA",
+      "thumbnail": "https://i.ytimg.com/vi/OMY42XlCOTA/hqdefault.jpg",
+      "published": "",
+      "channel": "One Sports",
+      "sourceName": "One Sports",
+      "sourceChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "verificationStatus": "verified"
+    },
+    {
       "id": "GL_qmNYZioc",
       "title": "Dikachi Ududo POSTS double-double in UP's in FINALS G1 | UAAP SEASON 89 MENS BASKETBALL | HIGHLIGHTS",
       "url": "https://www.youtube.com/watch?v=GL_qmNYZioc",
@@ -200,32 +222,10 @@
       "verificationStatus": "verified"
     },
     {
-      "id": "OMY42XlCOTA",
-      "title": "UP vs FEU | EXTENDED GAME HIGHLIGHTS | UAAP SEASON 89 MEN'S BASKETBALL",
-      "url": "https://www.youtube.com/watch?v=OMY42XlCOTA",
-      "thumbnail": "https://i.ytimg.com/vi/OMY42XlCOTA/hqdefault.jpg",
-      "published": "",
-      "channel": "One Sports",
-      "sourceName": "One Sports",
-      "sourceChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-      "verificationStatus": "verified"
-    },
-    {
       "id": "s65v8YW0Zfo",
       "title": "UP vs FEU | 3RD QUARTER HIGHLIGHTS | UAAP SEASON 89 MEN'S BASKETBALL",
       "url": "https://www.youtube.com/watch?v=s65v8YW0Zfo",
       "thumbnail": "https://i.ytimg.com/vi/s65v8YW0Zfo/hqdefault.jpg",
-      "published": "",
-      "channel": "One Sports",
-      "sourceName": "One Sports",
-      "sourceChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-      "verificationStatus": "verified"
-    },
-    {
-      "id": "R-Z3bRd2Grc",
-      "title": "UP vs FEU | 1ST HALF HIGHLIGHTS | UAAP SEASON 89 MEN'S BASKETBALL",
-      "url": "https://www.youtube.com/watch?v=R-Z3bRd2Grc",
-      "thumbnail": "https://i.ytimg.com/vi/R-Z3bRd2Grc/hqdefault.jpg",
       "published": "",
       "channel": "One Sports",
       "sourceName": "One Sports",
@@ -858,26 +858,24 @@
       "url": "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=1"
     }
   ],
-  "highlightsUpdatedAt": "2026-12-13T13:44:30+00:00",
+  "highlightsUpdatedAt": "2026-12-14T04:38:41+00:00",
   "automation": {
     "enabled": true,
-    "mode": "game-day",
-    "dataRefreshMinutes": 15,
-    "livestreamRefreshMinutes": 5,
+    "mode": "idle",
+    "dataRefreshMinutes": 180,
+    "livestreamRefreshMinutes": 0,
     "scheduleAware": {
       "enabled": true,
       "timezone": "Asia/Manila",
-      "mode": "game-day",
-      "gameDay": true,
-      "todayGameCount": 1,
-      "todayGames": [
-        "uaap-live-63"
-      ],
+      "mode": "idle",
+      "gameDay": false,
+      "todayGameCount": 0,
+      "todayGames": [],
       "nextGameAt": "2026-12-16T18:00:00+08:00",
       "idleDiscoveryMinutes": 180,
       "gameDayDataRefreshMinutes": 15,
       "gameDayLivestreamRefreshMinutes": 5,
-      "lastSlowCheckAt": "2026-12-13T21:44:18+08:00"
+      "lastSlowCheckAt": "2026-12-14T12:38:28+08:00"
     },
     "failClosed": true
   }
