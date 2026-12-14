@@ -1,50 +1,14 @@
 {
   "special": true,
   "league": "WTA Tour",
-  "live": true,
-  "updatedAt": "2026-12-14T10:03:04.500010+00:00",
+  "live": false,
+  "updatedAt": "2026-12-14T10:03:11.210285+00:00",
   "sourceName": "WTA Official Scores scrape",
   "sourceUrl": "https://www.wtatennis.com/scores/",
   "verificationSource": "WTA Official Scores",
   "verificationUrl": "https://www.wtatennis.com/scores/",
-  "pageLiveCount": 1,
-  "parsedMatchCount": 1,
+  "pageLiveCount": null,
+  "parsedMatchCount": 0,
   "note": "GitHub scrape of the rendered WTA Scores page. Game points, current set number, current-set games and per-set scores are stored separately.",
-  "games": [
-    {
-      "eventId": "wta-scrape-0-upcoming-avdeeva-iatcenko-falkowska",
-      "date": "2026-12-14T10:03:04.498487+00:00",
-      "displayTime": "Open BLS de Limoges • France",
-      "away": "Upcoming / Avdeeva",
-      "home": "Iatcenko / Falkowska",
-      "awayScore": "6 5 0 · 15",
-      "homeScore": "7 0 · 30",
-      "awaySets": [
-        "6",
-        "5",
-        "0"
-      ],
-      "homeSets": [
-        "7",
-        "0"
-      ],
-      "awayPoint": "15",
-      "homePoint": "30",
-      "currentSet": 3,
-      "awayCurrentSetGames": 0,
-      "homeCurrentSetGames": 0,
-      "awaySetsWon": 0,
-      "homeSetsWon": 1,
-      "round": "Quarterfinals",
-      "court": "",
-      "status": "Live Match: 0:56 · Quarterfinals",
-      "state": "live",
-      "eventOnly": false,
-      "title": "Open BLS de Limoges • France",
-      "sourceName": "WTA Official Scores scrape",
-      "sourceUrl": "https://www.wtatennis.com/scores/",
-      "verificationSource": "WTA Official Scores",
-      "verificationUrl": "https://www.wtatennis.com/scores/"
-    }
-  ]
+  "games": []
 }
