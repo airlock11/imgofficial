@@ -26,8 +26,14 @@ async function load(){
 
   const league=regional?.leagues?.pba||{};
   const games=Array.isArray(league.games)?league.games:[];
-  const live=games.filter(g=>g.state==="in"||/live/i.test(g.status||""));
-  const upcoming=games.filter(g=>g.state==="scheduled").sort((a,b)=>new Date(a.date)-new Date(b.date));
+  // The PBA listing remains accessible even if the regional collector falls
+  // behind. Past, unconfirmed fixtures must never masquerade as upcoming/live.
+  const now=Date.now();
+  const dated=g=>Date.parse(g?.date||"");
+  const live=games.filter(g=>(g.state==="in"||/live/i.test(g.status||""))&&
+    Number.isFinite(dated(g))&&Math.abs(dated(g)-now)<12*60*60*1000);
+  const upcoming=games.filter(g=>g.state==="scheduled"&&
+    Number.isFinite(dated(g))&&dated(g)>=now).sort((a,b)=>new Date(a.date)-new Date(b.date));
   const finals=games.filter(g=>g.state==="final").sort((a,b)=>new Date(b.date)-new Date(a.date));
   const streams=(yt.streams||[]).filter(x=>x.leagueKey==="pba"&&String(x.verificationStatus||x.stream?.verificationStatus||"")==="verified");
 

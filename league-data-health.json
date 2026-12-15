@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:54:57.457054+00:00",
+  "updatedAt": "2026-12-15T14:52:46.277Z",
   "policy": {
     "publishVerifiedOnly": true,
     "preserveLastValidOnFailure": true,
@@ -9,13 +9,14 @@
   },
   "summary": {
     "leagues": 54,
-    "visible": 38,
-    "suspended": 16,
+    "visible": 39,
+    "suspended": 15,
     "activeFixtures": 6,
-    "staleFixtures": 10,
+    "staleFixtures": 9,
     "needsSource": 0,
     "liveApiUnverified": 17,
-    "offSeason": 9
+    "offSeason": 9,
+    "feedStaleListed": 1
   },
   "leagues": {
     "asian_games": {
@@ -291,8 +292,8 @@
       "sport": "Basketball",
       "pipeline": "regional",
       "automatic": true,
-      "status": "stale-fixtures",
-      "publicVisible": false,
+      "status": "feed-stale",
+      "publicVisible": true,
       "fixtureCount": 20,
       "recentOrUpcomingFixtureCount": 0,
       "lastRecordedFixtureAt": "2026-10-21T11:30:00+00:00",
@@ -303,7 +304,7 @@
       "statisticsPublished": true,
       "standingsPublished": false,
       "rankingsPublished": false,
-      "note": "Latest recorded fixtures are too old; a JSON update is not a new fixture."
+      "note": "The league stays listed, but the published schedule is outdated; live and upcoming games require refreshed sources."
     },
     "ncaa_ph": {
       "label": "NCAA Philippines",

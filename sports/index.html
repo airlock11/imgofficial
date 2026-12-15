@@ -284,7 +284,7 @@ async function refreshSportsVisibility(){
     const report=await r.json();
     const hidden=new Set(Object.entries(report?.leagues||{}).filter(([,v])=>v?.publicVisible===false).map(([k])=>k));
     for(const sport of Object.keys(sportsDirectory)){
-      sportsDirectory[sport]=sportsDirectory[sport].filter(league=>!hidden.has(league[2]));
+      sportsDirectory[sport]=sportsDirectory[sport].filter(league=>league[2]==='pba'||!hidden.has(league[2]));
     }
     renderSports();hydrateLogos();
   }catch(error){console.warn('League availability report unavailable',error)}

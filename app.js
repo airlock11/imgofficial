@@ -522,7 +522,7 @@ async function refreshLeagueVisibility(){
     const report=await response.json();
     const hidden=new Set(Object.entries(report?.leagues||{}).filter(([,v])=>v?.publicVisible===false).map(([k])=>k));
     const before=scoreLeagueOrder.length;
-    scoreLeagueOrder=scoreLeagueOrder.filter(k=>!hidden.has(k));
+    scoreLeagueOrder=scoreLeagueOrder.filter(k=>k==='pba'||!hidden.has(k));
     if(before===scoreLeagueOrder.length)return;
     if(!scoreLeagueOrder.includes(currentScoreLeague)){
       currentScoreLeague=scoreLeagueOrder.includes('soccer')?'soccer':scoreLeagueOrder[0]||'soccer';
@@ -1177,7 +1177,18 @@ const regionalWebSnapshots={
 };
 function regionalSnapshotGames(sport){
   const snapshot=getRegionalSnapshot(sport);
-  return snapshot?(snapshot.games||[]).map(g=>({...g,homeLogo:g.homeLogo||'',awayLogo:g.awayLogo||'',odds:null,oddsList:[],highlights:Array.isArray(g.highlights)?g.highlights:[],highlightsChecked:true,streams:Array.isArray(g.streams)?g.streams:[],streamsChecked:Boolean(g.streamsChecked||Array.isArray(g.streams))})):[];
+  const now=Date.now();
+  return snapshot?(snapshot.games||[]).filter(g=>{
+    // PBA coverage stays visible, but an unconfirmed October fixture may not
+    // appear as a future game or as currently live in December.
+    if(sport!=='pba')return true;
+    const when=Date.parse(g?.date||'');
+    if(g?.state==='scheduled')return Number.isFinite(when)&&when>=now;
+    if(g?.state==='live'||g?.state==='in'||/live/i.test(g?.status||'')){
+      return Number.isFinite(when)&&Math.abs(when-now)<12*60*60*1000;
+    }
+    return true; // Preserve dated final scores as historical results.
+  }).map(g=>({...g,homeLogo:g.homeLogo||'',awayLogo:g.awayLogo||'',odds:null,oddsList:[],highlights:Array.isArray(g.highlights)?g.highlights:[],highlightsChecked:true,streams:Array.isArray(g.streams)?g.streams:[],streamsChecked:Boolean(g.streamsChecked||Array.isArray(g.streams))})):[];
 }
 function renderRegionalContext(){const host=document.getElementById('leagueContext');if(host){host.innerHTML='';host.hidden=true;}}
 

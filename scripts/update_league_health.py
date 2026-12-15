@@ -17,6 +17,10 @@ UPCOMING_WINDOW = timedelta(days=90)
 
 # Limited tournaments and genuinely seasonal calendars retain archive listings
 # between seasons. For continuing leagues, a 21-day fixture gap is suspicious.
+# The PBA has a permanent public league page. Missing collector updates should
+# flag its schedule feed, not erase the league from navigation.
+PUBLIC_REFERENCE_LEAGUES = {"pba"}
+
 SEASONAL = {
     "asian_games", "wnba", "mls", "atp", "wta", "australian_open",
     "wimbledon", "us_open", "ipl", "bigbash", "cricket_world_cup",
@@ -93,11 +97,16 @@ for key, meta in registry.get("leagues", {}).items():
     else:
         status = "stale-fixtures"
 
+    if key in PUBLIC_REFERENCE_LEAGUES and not manually_hidden and status in ("needs-source", "stale-fixtures"):
+        status = "feed-stale"
+
     visible = not manually_hidden and status not in ("needs-source", "stale-fixtures")
     if manually_hidden:
         note = meta.get("visibilityReason", "Feed unavailable")
     elif pipeline == "direct_espn":
         note = "Client-side API and its fallback require independent live checks."
+    elif status == "feed-stale":
+        note = "The league stays listed, but the published schedule is outdated; live and upcoming games require refreshed sources."
     elif status == "needs-source":
         note = "No published scores or scheduled fixtures from known sources."
     elif status == "stale-fixtures":
@@ -133,6 +142,7 @@ summary = {
     "suspended": sum(1 for x in rows.values() if not x["publicVisible"]),
     "activeFixtures": sum(1 for x in rows.values() if x["status"] == "active-fixtures"),
     "staleFixtures": sum(1 for x in rows.values() if x["status"] == "stale-fixtures"),
+    "feedStaleListed": sum(1 for x in rows.values() if x["status"] == "feed-stale"),
     "needsSource": sum(1 for x in rows.values() if x["status"] == "needs-source"),
     "liveApiUnverified": sum(1 for x in rows.values() if x["status"] == "live-api-unverified"),
     "offSeason": sum(1 for x in rows.values() if x["status"] == "off-season"),
