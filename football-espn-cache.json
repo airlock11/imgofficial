@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-14T07:26:19.214Z",
+  "updatedAt": "2026-12-15T03:58:20.793Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -481,10 +481,10 @@
           "away": "Tottenham Hotspur",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "homeScore": "0",
+          "homeScore": "2",
           "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "state": "final",
+          "status": "FT",
           "venue": "The MKM Stadium",
           "competition": "Premier League",
           "category": "England"
@@ -1028,6 +1028,17 @@
         },
         {
           "rank": 6,
+          "team": "Hull City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "played": 15,
+          "wins": 6,
+          "draws": 6,
+          "losses": 3,
+          "goalDiff": 7,
+          "points": 24
+        },
+        {
+          "rank": 7,
           "team": "Leeds United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "played": 15,
@@ -1038,7 +1049,7 @@
           "points": 24
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Chelsea",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "played": 15,
@@ -1049,7 +1060,7 @@
           "points": 23
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Aston Villa",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "played": 15,
@@ -1060,7 +1071,7 @@
           "points": 22
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Newcastle United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "played": 15,
@@ -1071,7 +1082,7 @@
           "points": 22
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "AFC Bournemouth",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "played": 15,
@@ -1082,25 +1093,14 @@
           "points": 22
         },
         {
-          "rank": 11,
-          "team": "Hull City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "played": 14,
-          "wins": 5,
-          "draws": 6,
-          "losses": 3,
-          "goalDiff": 5,
-          "points": 21
-        },
-        {
           "rank": 12,
           "team": "Tottenham Hotspur",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "played": 14,
+          "played": 15,
           "wins": 5,
           "draws": 5,
-          "losses": 4,
-          "goalDiff": 3,
+          "losses": 5,
+          "goalDiff": 1,
           "points": 20
         },
         {
@@ -1192,7 +1192,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-14T07:26:18.437Z"
+      "verifiedAt": "2026-12-15T03:58:20.309Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -1200,22 +1200,6 @@
       "espn": "esp.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "games": [
-        {
-          "eventId": "401882792",
-          "date": "2026-11-30T20:00Z",
-          "displayTime": "",
-          "home": "Espanyol",
-          "away": "Getafe",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "RCDE Stadium",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
         {
           "eventId": "401882698",
           "date": "2026-12-02T18:00Z",
@@ -1576,10 +1560,10 @@
           "away": "Celta Vigo",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "1",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "RCDE Stadium",
           "competition": "La Liga",
           "category": "Spain"
@@ -1880,6 +1864,17 @@
         },
         {
           "rank": 13,
+          "team": "Espanyol",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "played": 16,
+          "wins": 4,
+          "draws": 6,
+          "losses": 6,
+          "goalDiff": 0,
+          "points": 18
+        },
+        {
+          "rank": 14,
           "team": "Rayo Vallecano",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
           "played": 16,
@@ -1888,17 +1883,6 @@
           "losses": 8,
           "goalDiff": -12,
           "points": 18
-        },
-        {
-          "rank": 14,
-          "team": "Espanyol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "played": 15,
-          "wins": 4,
-          "draws": 5,
-          "losses": 6,
-          "goalDiff": 0,
-          "points": 17
         },
         {
           "rank": 15,
@@ -1915,12 +1899,12 @@
           "rank": 16,
           "team": "Celta Vigo",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "played": 15,
+          "played": 16,
           "wins": 2,
-          "draws": 7,
+          "draws": 8,
           "losses": 6,
           "goalDiff": -5,
-          "points": 13
+          "points": 14
         },
         {
           "rank": 17,
@@ -1967,7 +1951,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-14T07:26:18.626Z"
+      "verifiedAt": "2026-12-15T03:58:20.479Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -2608,7 +2592,7 @@
           "points": 6
         }
       ],
-      "verifiedAt": "2026-12-14T07:26:18.792Z"
+      "verifiedAt": "2026-12-15T03:58:20.636Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -2616,38 +2600,6 @@
       "espn": "ita.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "games": [
-        {
-          "eventId": "401875095",
-          "date": "2026-11-30T17:30Z",
-          "displayTime": "",
-          "home": "Lecce",
-          "away": "Atalanta",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "homeScore": "1",
-          "awayScore": "2",
-          "state": "final",
-          "status": "FT",
-          "venue": "Via Del Mare",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
-        {
-          "eventId": "401875019",
-          "date": "2026-11-30T19:45Z",
-          "displayTime": "",
-          "home": "Cagliari",
-          "away": "AC Milan",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "homeScore": "0",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Unipol Domus",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
         {
           "eventId": "401874984",
           "date": "2026-12-04T19:45Z",
@@ -2944,10 +2896,10 @@
           "away": "Genoa",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "homeScore": "0",
+          "homeScore": "3",
           "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "state": "final",
+          "status": "FT",
           "venue": "New Balance Arena",
           "competition": "Serie A",
           "category": "Italy"
@@ -2960,10 +2912,10 @@
           "away": "Monza",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "1",
+          "awayScore": "2",
+          "state": "final",
+          "status": "FT",
           "venue": "Allianz Stadium",
           "competition": "Serie A",
           "category": "Italy"
@@ -3200,11 +3152,11 @@
           "rank": 7,
           "team": "Juventus",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "played": 14,
+          "played": 15,
           "wins": 7,
           "draws": 3,
-          "losses": 4,
-          "goalDiff": 8,
+          "losses": 5,
+          "goalDiff": 7,
           "points": 24
         },
         {
@@ -3220,6 +3172,17 @@
         },
         {
           "rank": 9,
+          "team": "Atalanta",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "played": 15,
+          "wins": 6,
+          "draws": 4,
+          "losses": 5,
+          "goalDiff": 1,
+          "points": 22
+        },
+        {
+          "rank": 10,
           "team": "Napoli",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "played": 15,
@@ -3230,25 +3193,14 @@
           "points": 20
         },
         {
-          "rank": 10,
-          "team": "Atalanta",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "played": 14,
-          "wins": 5,
-          "draws": 4,
-          "losses": 5,
-          "goalDiff": -2,
-          "points": 19
-        },
-        {
           "rank": 11,
           "team": "Genoa",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-          "played": 14,
+          "played": 15,
           "wins": 5,
           "draws": 2,
-          "losses": 7,
-          "goalDiff": -7,
+          "losses": 8,
+          "goalDiff": -10,
           "points": 17
         },
         {
@@ -3277,12 +3229,12 @@
           "rank": 14,
           "team": "Monza",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-          "played": 14,
-          "wins": 4,
+          "played": 15,
+          "wins": 5,
           "draws": 1,
           "losses": 9,
-          "goalDiff": -7,
-          "points": 13
+          "goalDiff": -6,
+          "points": 16
         },
         {
           "rank": 15,
@@ -3351,7 +3303,7 @@
           "points": 9
         }
       ],
-      "verifiedAt": "2026-12-14T07:26:19.214Z"
+      "verifiedAt": "2026-12-15T03:58:20.792Z"
     }
   }
 }
