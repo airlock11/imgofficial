@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-16T11:46:13.131Z",
+  "updatedAt": "2026-12-16T20:51:26.393Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -9,134 +9,6 @@
       "espn": "eng.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "games": [
-        {
-          "eventId": "401879222",
-          "date": "2026-12-02T19:30Z",
-          "displayTime": "",
-          "home": "Chelsea",
-          "away": "Crystal Palace",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "homeScore": "2",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Stamford Bridge",
-          "competition": "Premier League",
-          "category": "England"
-        },
-        {
-          "eventId": "401879220",
-          "date": "2026-12-02T19:30Z",
-          "displayTime": "",
-          "home": "Hull City",
-          "away": "Nottingham Forest",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "homeScore": "1",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "The MKM Stadium",
-          "competition": "Premier League",
-          "category": "England"
-        },
-        {
-          "eventId": "401879219",
-          "date": "2026-12-02T19:30Z",
-          "displayTime": "",
-          "home": "Liverpool",
-          "away": "Sunderland",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "homeScore": "2",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Anfield",
-          "competition": "Premier League",
-          "category": "England"
-        },
-        {
-          "eventId": "401879218",
-          "date": "2026-12-02T19:30Z",
-          "displayTime": "",
-          "home": "Manchester City",
-          "away": "Leeds United",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "homeScore": "2",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "Etihad Stadium",
-          "competition": "Premier League",
-          "category": "England"
-        },
-        {
-          "eventId": "401879223",
-          "date": "2026-12-02T20:15Z",
-          "displayTime": "",
-          "home": "AFC Bournemouth",
-          "away": "Brighton & Hove Albion",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "Vitality Stadium",
-          "competition": "Premier League",
-          "category": "England"
-        },
-        {
-          "eventId": "401878751",
-          "date": "2026-12-02T20:15Z",
-          "displayTime": "",
-          "home": "Aston Villa",
-          "away": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "homeScore": "2",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Villa Park",
-          "competition": "Premier League",
-          "category": "England"
-        },
-        {
-          "eventId": "401878750",
-          "date": "2026-12-02T20:15Z",
-          "displayTime": "",
-          "home": "Brentford",
-          "away": "Arsenal",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "homeScore": "1",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Gtech Community Stadium",
-          "competition": "Premier League",
-          "category": "England"
-        },
-        {
-          "eventId": "401879217",
-          "date": "2026-12-02T20:15Z",
-          "displayTime": "",
-          "home": "Newcastle United",
-          "away": "Manchester United",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "homeScore": "2",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "St. James' Park",
-          "competition": "Premier League",
-          "category": "England"
-        },
         {
           "eventId": "401878749",
           "date": "2026-12-03T20:00Z",
@@ -1176,7 +1048,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-16T11:46:12.743Z"
+      "verifiedAt": "2026-12-16T20:51:25.930Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -1184,38 +1056,6 @@
       "espn": "esp.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "games": [
-        {
-          "eventId": "401882698",
-          "date": "2026-12-02T18:00Z",
-          "displayTime": "",
-          "home": "Real Sociedad",
-          "away": "Real Madrid",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "homeScore": "0",
-          "awayScore": "4",
-          "state": "final",
-          "status": "FT",
-          "venue": "Reale Arena",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
-        {
-          "eventId": "401882700",
-          "date": "2026-12-02T20:30Z",
-          "displayTime": "",
-          "home": "Barcelona",
-          "away": "Atlético Madrid",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "homeScore": "2",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Spotify Camp Nou",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
         {
           "eventId": "401882786",
           "date": "2026-12-04T20:00Z",
@@ -1935,7 +1775,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-16T11:46:12.879Z"
+      "verifiedAt": "2026-12-16T20:51:26.096Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -2576,7 +2416,7 @@
           "points": 6
         }
       ],
-      "verifiedAt": "2026-12-16T11:46:12.980Z"
+      "verifiedAt": "2026-12-16T20:51:26.243Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -3287,7 +3127,7 @@
           "points": 9
         }
       ],
-      "verifiedAt": "2026-12-16T11:46:13.130Z"
+      "verifiedAt": "2026-12-16T20:51:26.393Z"
     }
   }
 }
