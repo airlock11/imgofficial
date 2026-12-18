@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-18T15:21:55.480Z",
+  "updatedAt": "2026-12-18T23:30:37.881Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -1032,7 +1032,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-18T15:21:55.141Z"
+      "verifiedAt": "2026-12-18T23:30:36.228Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -1040,22 +1040,6 @@
       "espn": "esp.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "games": [
-        {
-          "eventId": "401882786",
-          "date": "2026-12-04T20:00Z",
-          "displayTime": "",
-          "home": "Alavés",
-          "away": "Espanyol",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "homeScore": "2",
-          "awayScore": "2",
-          "state": "final",
-          "status": "FT",
-          "venue": "Mendizorrotza",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
         {
           "eventId": "401882780",
           "date": "2026-12-05T13:00Z",
@@ -1759,7 +1743,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-18T15:21:55.287Z"
+      "verifiedAt": "2026-12-18T23:30:37.465Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -1767,22 +1751,6 @@
       "espn": "ger.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
       "games": [
-        {
-          "eventId": "401884718",
-          "date": "2026-12-04T19:30Z",
-          "displayTime": "",
-          "home": "Bayern Munich",
-          "away": "SC Paderborn 07",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "homeScore": "1",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "Allianz Arena",
-          "competition": "Bundesliga",
-          "category": "Germany"
-        },
         {
           "eventId": "401884712",
           "date": "2026-12-05T14:30Z",
@@ -2063,10 +2031,10 @@
           "away": "Werder Bremen",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "homeScore": "0",
+          "homeScore": "2",
           "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "state": "final",
+          "status": "FT",
           "venue": "Allianz Arena",
           "competition": "Bundesliga",
           "category": "Germany"
@@ -2214,6 +2182,17 @@
         },
         {
           "rank": 2,
+          "team": "Bayern Munich",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "played": 14,
+          "wins": 8,
+          "draws": 5,
+          "losses": 1,
+          "goalDiff": 21,
+          "points": 29
+        },
+        {
+          "rank": 3,
           "team": "Bayer Leverkusen",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
           "played": 13,
@@ -2224,7 +2203,7 @@
           "points": 28
         },
         {
-          "rank": 3,
+          "rank": 4,
           "team": "SC Freiburg",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
           "played": 13,
@@ -2233,17 +2212,6 @@
           "losses": 2,
           "goalDiff": 14,
           "points": 27
-        },
-        {
-          "rank": 4,
-          "team": "Bayern Munich",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "played": 13,
-          "wins": 7,
-          "draws": 5,
-          "losses": 1,
-          "goalDiff": 19,
-          "points": 26
         },
         {
           "rank": 5,
@@ -2271,11 +2239,11 @@
           "rank": 7,
           "team": "Werder Bremen",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-          "played": 13,
+          "played": 14,
           "wins": 5,
           "draws": 4,
-          "losses": 4,
-          "goalDiff": 2,
+          "losses": 5,
+          "goalDiff": 0,
           "points": 19
         },
         {
@@ -2400,7 +2368,7 @@
           "points": 6
         }
       ],
-      "verifiedAt": "2026-12-18T15:21:55.378Z"
+      "verifiedAt": "2026-12-18T23:30:37.694Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -2408,22 +2376,6 @@
       "espn": "ita.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "games": [
-        {
-          "eventId": "401874984",
-          "date": "2026-12-04T19:45Z",
-          "displayTime": "",
-          "home": "Bologna",
-          "away": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "homeScore": "1",
-          "awayScore": "0",
-          "state": "final",
-          "status": "FT",
-          "venue": "Renato Dall'Ara",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
         {
           "eventId": "401874975",
           "date": "2026-12-05T14:00Z",
@@ -2736,10 +2688,10 @@
           "away": "Lazio",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "2",
+          "awayScore": "6",
+          "state": "final",
+          "status": "FT",
           "venue": "Stadio Benito Stirpe",
           "competition": "Serie A",
           "category": "Italy"
@@ -2752,10 +2704,10 @@
           "away": "Internazionale",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "1",
+          "awayScore": "5",
+          "state": "final",
+          "status": "FT",
           "venue": "Via Del Mare",
           "competition": "Serie A",
           "category": "Italy"
@@ -2894,23 +2846,23 @@
           "rank": 1,
           "team": "Lazio",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "played": 15,
-          "wins": 12,
+          "played": 16,
+          "wins": 13,
           "draws": 3,
           "losses": 0,
-          "goalDiff": 21,
-          "points": 39
+          "goalDiff": 25,
+          "points": 42
         },
         {
           "rank": 2,
           "team": "Internazionale",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "played": 15,
-          "wins": 10,
+          "played": 16,
+          "wins": 11,
           "draws": 4,
           "losses": 1,
-          "goalDiff": 19,
-          "points": 34
+          "goalDiff": 23,
+          "points": 37
         },
         {
           "rank": 3,
@@ -2949,11 +2901,11 @@
           "rank": 6,
           "team": "Frosinone",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-          "played": 15,
+          "played": 16,
           "wins": 8,
           "draws": 3,
-          "losses": 4,
-          "goalDiff": 9,
+          "losses": 5,
+          "goalDiff": 5,
           "points": 27
         },
         {
@@ -3048,11 +3000,11 @@
           "rank": 15,
           "team": "Lecce",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "played": 15,
+          "played": 16,
           "wins": 4,
           "draws": 1,
-          "losses": 10,
-          "goalDiff": -14,
+          "losses": 11,
+          "goalDiff": -18,
           "points": 13
         },
         {
@@ -3111,7 +3063,7 @@
           "points": 9
         }
       ],
-      "verifiedAt": "2026-12-18T15:21:55.480Z"
+      "verifiedAt": "2026-12-18T23:30:37.880Z"
     }
   }
 }
