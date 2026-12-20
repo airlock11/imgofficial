@@ -1,14 +1,88 @@
 {
   "special": true,
   "league": "WTA Tour",
-  "live": false,
-  "updatedAt": "2026-12-20T19:50:04.876927+00:00",
+  "live": true,
+  "updatedAt": "2026-12-20T19:50:10.977048+00:00",
   "sourceName": "WTA Official Scores scrape",
   "sourceUrl": "https://www.wtatennis.com/scores/",
   "verificationSource": "WTA Official Scores",
   "verificationUrl": "https://www.wtatennis.com/scores/",
-  "pageLiveCount": null,
-  "parsedMatchCount": 0,
+  "pageLiveCount": 0,
+  "parsedMatchCount": 2,
   "note": "GitHub scrape of the rendered WTA Scores page. Game points, current set number, current-set games and per-set scores are stored separately.",
-  "games": []
+  "games": [
+    {
+      "eventId": "wta-scrape-0-e-alexandrova-j-garland",
+      "date": "2026-12-20T19:50:10.975528+00:00",
+      "displayTime": "Open BLS de Limoges • France",
+      "away": "E. Alexandrova",
+      "home": "J. Garland",
+      "awayScore": "7 4 6",
+      "homeScore": "6 5 6 3",
+      "awaySets": [
+        "7",
+        "4",
+        "6"
+      ],
+      "homeSets": [
+        "6",
+        "5",
+        "6",
+        "3"
+      ],
+      "awayPoint": "—",
+      "homePoint": "—",
+      "currentSet": 4,
+      "awayCurrentSetGames": 0,
+      "homeCurrentSetGames": 3,
+      "awaySetsWon": 1,
+      "homeSetsWon": 0,
+      "round": "Final",
+      "court": "",
+      "status": "Suspended · Final",
+      "state": "suspended",
+      "eventOnly": false,
+      "title": "Open BLS de Limoges • France",
+      "sourceName": "WTA Official Scores scrape",
+      "sourceUrl": "https://www.wtatennis.com/scores/",
+      "verificationSource": "WTA Official Scores",
+      "verificationUrl": "https://www.wtatennis.com/scores/"
+    },
+    {
+      "eventId": "wta-scrape-1-upcoming-kucmova-laboutkova-brooks",
+      "date": "2026-12-20T19:50:10.975903+00:00",
+      "displayTime": "Open BLS de Limoges • France",
+      "away": "Upcoming / Kucmova",
+      "home": "Laboutkova / Brooks",
+      "awayScore": "6 2 10",
+      "homeScore": "4 6 8",
+      "awaySets": [
+        "6",
+        "2",
+        "10"
+      ],
+      "homeSets": [
+        "4",
+        "6",
+        "8"
+      ],
+      "awayPoint": "—",
+      "homePoint": "—",
+      "currentSet": 3,
+      "awayCurrentSetGames": 10,
+      "homeCurrentSetGames": 8,
+      "awaySetsWon": 1,
+      "homeSetsWon": 1,
+      "round": "Final",
+      "court": "",
+      "status": "Suspended · Final",
+      "state": "suspended",
+      "eventOnly": false,
+      "title": "Open BLS de Limoges • France",
+      "sourceName": "WTA Official Scores scrape",
+      "sourceUrl": "https://www.wtatennis.com/scores/",
+      "verificationSource": "WTA Official Scores",
+      "verificationUrl": "https://www.wtatennis.com/scores/"
+    }
+  ]
 }
