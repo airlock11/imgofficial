@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-21T19:30:54.158Z",
+  "updatedAt": "2026-12-22T01:53:22.356Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -322,9 +322,9 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "awayScore": "2",
+          "state": "final",
+          "status": "FT",
           "venue": "Stamford Bridge",
           "competition": "Premier League",
           "category": "England"
@@ -719,6 +719,17 @@
         },
         {
           "rank": 7,
+          "team": "Aston Villa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "played": 16,
+          "wins": 6,
+          "draws": 7,
+          "losses": 3,
+          "goalDiff": 6,
+          "points": 25
+        },
+        {
+          "rank": 8,
           "team": "Newcastle United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
           "played": 16,
@@ -729,7 +740,7 @@
           "points": 25
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Hull City",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "played": 16,
@@ -740,18 +751,18 @@
           "points": 24
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Chelsea",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "played": 15,
+          "played": 16,
           "wins": 7,
           "draws": 2,
-          "losses": 6,
-          "goalDiff": 3,
+          "losses": 7,
+          "goalDiff": 1,
           "points": 23
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "AFC Bournemouth",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "played": 16,
@@ -760,17 +771,6 @@
           "losses": 5,
           "goalDiff": 0,
           "points": 23
-        },
-        {
-          "rank": 11,
-          "team": "Aston Villa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "played": 15,
-          "wins": 5,
-          "draws": 7,
-          "losses": 3,
-          "goalDiff": 4,
-          "points": 22
         },
         {
           "rank": 12,
@@ -872,7 +872,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-21T19:30:53.585Z"
+      "verifiedAt": "2026-12-22T01:53:21.904Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -880,22 +880,6 @@
       "espn": "esp.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "games": [
-        {
-          "eventId": "401882778",
-          "date": "2026-12-07T20:00Z",
-          "displayTime": "",
-          "home": "Sevilla",
-          "away": "Málaga",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "homeScore": "6",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Ramón Sánchez Pizjuán Stadium",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
         {
           "eventId": "401882849",
           "date": "2026-12-09T19:00Z",
@@ -1224,10 +1208,10 @@
           "away": "Real Betis",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "homeScore": "2",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "San Mamés",
           "competition": "La Liga",
           "category": "Spain"
@@ -1271,11 +1255,11 @@
           "rank": 4,
           "team": "Real Betis",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "played": 16,
+          "played": 17,
           "wins": 9,
           "draws": 4,
-          "losses": 3,
-          "goalDiff": 5,
+          "losses": 4,
+          "goalDiff": 4,
           "points": 31
         },
         {
@@ -1291,6 +1275,17 @@
         },
         {
           "rank": 6,
+          "team": "Athletic Club",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "played": 17,
+          "wins": 7,
+          "draws": 6,
+          "losses": 4,
+          "goalDiff": 10,
+          "points": 27
+        },
+        {
+          "rank": 7,
           "team": "Villarreal",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "played": 17,
@@ -1301,7 +1296,7 @@
           "points": 27
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Real Sociedad",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "played": 18,
@@ -1310,17 +1305,6 @@
           "losses": 9,
           "goalDiff": -9,
           "points": 25
-        },
-        {
-          "rank": 8,
-          "team": "Athletic Club",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "played": 16,
-          "wins": 6,
-          "draws": 6,
-          "losses": 4,
-          "goalDiff": 9,
-          "points": 24
         },
         {
           "rank": 9,
@@ -1455,7 +1439,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-21T19:30:53.812Z"
+      "verifiedAt": "2026-12-22T01:53:22.099Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -1952,7 +1936,7 @@
           "points": 6
         }
       ],
-      "verifiedAt": "2026-12-21T19:30:53.979Z"
+      "verifiedAt": "2026-12-22T01:53:22.221Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -1960,22 +1944,6 @@
       "espn": "ita.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "games": [
-        {
-          "eventId": "401875107",
-          "date": "2026-12-07T19:45Z",
-          "displayTime": "",
-          "home": "Fiorentina",
-          "away": "Cagliari",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "homeScore": "3",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Stadio Artemio Franchi",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
         {
           "eventId": "401874775",
           "date": "2026-12-11T19:45Z",
@@ -2519,7 +2487,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-21T19:30:54.158Z"
+      "verifiedAt": "2026-12-22T01:53:22.356Z"
     }
   }
 }
