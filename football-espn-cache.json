@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-26T06:42:57.531Z",
+  "updatedAt": "2026-12-26T13:46:47.661Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -337,10 +337,10 @@
           "away": "Leeds United",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-          "homeScore": "0",
+          "homeScore": "2",
           "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "state": "live",
+          "status": "59'",
           "venue": "Villa Park",
           "competition": "Premier League",
           "category": "England"
@@ -872,7 +872,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-26T06:42:56.920Z"
+      "verifiedAt": "2026-12-26T13:46:47.246Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -880,22 +880,6 @@
       "espn": "esp.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "games": [
-        {
-          "eventId": "401882771",
-          "date": "2026-12-12T13:00Z",
-          "displayTime": "",
-          "home": "Levante",
-          "away": "Alavés",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "homeScore": "3",
-          "awayScore": "3",
-          "state": "final",
-          "status": "FT",
-          "venue": "Estadi Ciutat de València",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
         {
           "eventId": "401882767",
           "date": "2026-12-12T15:15Z",
@@ -1407,7 +1391,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-26T06:42:57.149Z"
+      "verifiedAt": "2026-12-26T13:46:47.399Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -1888,7 +1872,7 @@
           "points": 6
         }
       ],
-      "verifiedAt": "2026-12-26T06:42:57.347Z"
+      "verifiedAt": "2026-12-26T13:46:47.530Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -2423,7 +2407,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-26T06:42:57.530Z"
+      "verifiedAt": "2026-12-26T13:46:47.660Z"
     }
   }
 }
