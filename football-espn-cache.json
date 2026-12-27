@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-27T08:22:08.987Z",
+  "updatedAt": "2026-12-27T15:33:10.598Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -9,54 +9,6 @@
       "espn": "eng.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
       "games": [
-        {
-          "eventId": "401878746",
-          "date": "2026-12-13T14:00Z",
-          "displayTime": "",
-          "home": "Arsenal",
-          "away": "AFC Bournemouth",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-          "homeScore": "4",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Emirates Stadium",
-          "competition": "Premier League",
-          "category": "England"
-        },
-        {
-          "eventId": "401878745",
-          "date": "2026-12-13T14:00Z",
-          "displayTime": "",
-          "home": "Brighton & Hove Albion",
-          "away": "Everton",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "homeScore": "2",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "American Express Stadium",
-          "competition": "Premier League",
-          "category": "England"
-        },
-        {
-          "eventId": "401878741",
-          "date": "2026-12-13T14:00Z",
-          "displayTime": "",
-          "home": "Sunderland",
-          "away": "Nottingham Forest",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-          "homeScore": "2",
-          "awayScore": "2",
-          "state": "final",
-          "status": "FT",
-          "venue": "Stadium of Light",
-          "competition": "Premier League",
-          "category": "England"
-        },
         {
           "eventId": "401879208",
           "date": "2026-12-13T16:30Z",
@@ -386,9 +338,9 @@
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
           "homeScore": "0",
-          "awayScore": "0",
-          "state": "scheduled",
-          "status": "Scheduled",
+          "awayScore": "3",
+          "state": "live",
+          "status": "76'",
           "venue": "Coventry Building Society Arena",
           "competition": "Premier League",
           "category": "England"
@@ -808,7 +760,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-27T08:22:08.150Z"
+      "verifiedAt": "2026-12-27T15:33:09.551Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -816,38 +768,6 @@
       "espn": "esp.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
       "games": [
-        {
-          "eventId": "401882776",
-          "date": "2026-12-13T13:00Z",
-          "displayTime": "",
-          "home": "Atlético Madrid",
-          "away": "Valencia",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "homeScore": "2",
-          "awayScore": "2",
-          "state": "final",
-          "status": "FT",
-          "venue": "Riyadh Air Metropolitano",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
-        {
-          "eventId": "401882774",
-          "date": "2026-12-13T15:15Z",
-          "displayTime": "",
-          "home": "Deportivo",
-          "away": "Athletic Club",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "homeScore": "1",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Riazor",
-          "competition": "La Liga",
-          "category": "Spain"
-        },
         {
           "eventId": "401882768",
           "date": "2026-12-13T17:30Z",
@@ -1279,7 +1199,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-27T08:22:08.437Z"
+      "verifiedAt": "2026-12-27T15:33:09.738Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -1287,22 +1207,6 @@
       "espn": "ger.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
       "games": [
-        {
-          "eventId": "401884706",
-          "date": "2026-12-13T14:30Z",
-          "displayTime": "",
-          "home": "Mainz",
-          "away": "SC Freiburg",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-          "homeScore": "1",
-          "awayScore": "4",
-          "state": "final",
-          "status": "FT",
-          "venue": "MEWA ARENA",
-          "competition": "Bundesliga",
-          "category": "Germany"
-        },
         {
           "eventId": "401884707",
           "date": "2026-12-13T16:30Z",
@@ -1680,7 +1584,7 @@
           "points": 6
         }
       ],
-      "verifiedAt": "2026-12-27T08:22:08.707Z"
+      "verifiedAt": "2026-12-27T15:33:10.013Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -1688,38 +1592,6 @@
       "espn": "ita.1",
       "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
       "games": [
-        {
-          "eventId": "401875007",
-          "date": "2026-12-13T11:30Z",
-          "displayTime": "",
-          "home": "Lazio",
-          "away": "AS Roma",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "homeScore": "2",
-          "awayScore": "1",
-          "state": "final",
-          "status": "FT",
-          "venue": "Olimpico",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
-        {
-          "eventId": "401874766",
-          "date": "2026-12-13T14:00Z",
-          "displayTime": "",
-          "home": "Internazionale",
-          "away": "Torino",
-          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-          "homeScore": "3",
-          "awayScore": "3",
-          "state": "final",
-          "status": "FT",
-          "venue": "San Siro",
-          "competition": "Serie A",
-          "category": "Italy"
-        },
         {
           "eventId": "401874761",
           "date": "2026-12-13T17:00Z",
@@ -2167,7 +2039,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-27T08:22:08.987Z"
+      "verifiedAt": "2026-12-27T15:33:10.598Z"
     }
   }
 }
