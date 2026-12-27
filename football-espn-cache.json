@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-27T20:04:55.440Z",
+  "updatedAt": "2026-12-27T23:55:47.870Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -337,10 +337,10 @@
           "away": "Arsenal",
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "homeScore": "0",
-          "awayScore": "0",
-          "state": "live",
-          "status": "48'",
+          "homeScore": "1",
+          "awayScore": "1",
+          "state": "final",
+          "status": "FT",
           "venue": "Selhurst Park",
           "competition": "Premier League",
           "category": "England"
@@ -511,12 +511,12 @@
           "rank": 1,
           "team": "Arsenal",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "played": 16,
+          "played": 17,
           "wins": 11,
-          "draws": 4,
+          "draws": 5,
           "losses": 1,
           "goalDiff": 14,
-          "points": 37
+          "points": 38
         },
         {
           "rank": 2,
@@ -707,6 +707,17 @@
         },
         {
           "rank": 19,
+          "team": "Crystal Palace",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "played": 17,
+          "wins": 3,
+          "draws": 4,
+          "losses": 10,
+          "goalDiff": -16,
+          "points": 13
+        },
+        {
+          "rank": 20,
           "team": "Ipswich Town",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
           "played": 17,
@@ -715,20 +726,9 @@
           "losses": 10,
           "goalDiff": -17,
           "points": 13
-        },
-        {
-          "rank": 20,
-          "team": "Crystal Palace",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "played": 16,
-          "wins": 3,
-          "draws": 3,
-          "losses": 10,
-          "goalDiff": -16,
-          "points": 12
         }
       ],
-      "verifiedAt": "2026-12-27T20:04:54.741Z"
+      "verifiedAt": "2026-12-27T23:55:47.390Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -1135,7 +1135,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-27T20:04:54.976Z"
+      "verifiedAt": "2026-12-27T23:55:47.550Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -1488,7 +1488,7 @@
           "points": 6
         }
       ],
-      "verifiedAt": "2026-12-27T20:04:55.240Z"
+      "verifiedAt": "2026-12-27T23:55:47.764Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -1911,7 +1911,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-27T20:04:55.440Z"
+      "verifiedAt": "2026-12-27T23:55:47.870Z"
     }
   }
 }
