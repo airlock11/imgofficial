@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN public football data",
-  "updatedAt": "2026-12-29T21:56:11.949Z",
+  "updatedAt": "2026-12-30T02:30:53.741Z",
   "leagues": {
     "soccer": {
       "name": "Premier League",
@@ -371,8 +371,8 @@
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
           "homeScore": "0",
           "awayScore": "0",
-          "state": "live",
-          "status": "81'",
+          "state": "final",
+          "status": "FT",
           "venue": "Hill Dickinson Stadium",
           "competition": "Premier League",
           "category": "England"
@@ -504,6 +504,17 @@
         },
         {
           "rank": 2,
+          "team": "Manchester City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "played": 18,
+          "wins": 10,
+          "draws": 5,
+          "losses": 3,
+          "goalDiff": 12,
+          "points": 35
+        },
+        {
+          "rank": 3,
           "team": "Brighton & Hove Albion",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "played": 18,
@@ -511,17 +522,6 @@
           "draws": 4,
           "losses": 4,
           "goalDiff": 25,
-          "points": 34
-        },
-        {
-          "rank": 3,
-          "team": "Manchester City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "played": 17,
-          "wins": 10,
-          "draws": 4,
-          "losses": 3,
-          "goalDiff": 12,
           "points": 34
         },
         {
@@ -625,6 +625,17 @@
         },
         {
           "rank": 13,
+          "team": "Everton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "played": 18,
+          "wins": 4,
+          "draws": 7,
+          "losses": 7,
+          "goalDiff": -7,
+          "points": 19
+        },
+        {
+          "rank": 14,
           "team": "Nottingham Forest",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
           "played": 17,
@@ -632,17 +643,6 @@
           "draws": 6,
           "losses": 7,
           "goalDiff": -6,
-          "points": 18
-        },
-        {
-          "rank": 14,
-          "team": "Everton",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-          "played": 17,
-          "wins": 4,
-          "draws": 6,
-          "losses": 7,
-          "goalDiff": -7,
           "points": 18
         },
         {
@@ -712,7 +712,7 @@
           "points": 13
         }
       ],
-      "verifiedAt": "2026-12-29T21:56:11.322Z"
+      "verifiedAt": "2026-12-30T02:30:53.314Z"
     },
     "laliga": {
       "name": "La Liga",
@@ -1103,7 +1103,7 @@
           "points": 5
         }
       ],
-      "verifiedAt": "2026-12-29T21:56:11.491Z"
+      "verifiedAt": "2026-12-30T02:30:53.452Z"
     },
     "bundesliga": {
       "name": "Bundesliga",
@@ -1456,7 +1456,7 @@
           "points": 6
         }
       ],
-      "verifiedAt": "2026-12-29T21:56:11.619Z"
+      "verifiedAt": "2026-12-30T02:30:53.617Z"
     },
     "seriea": {
       "name": "Serie A",
@@ -1847,7 +1847,7 @@
           "points": 11
         }
       ],
-      "verifiedAt": "2026-12-29T21:56:11.949Z"
+      "verifiedAt": "2026-12-30T02:30:53.741Z"
     }
   }
 }
